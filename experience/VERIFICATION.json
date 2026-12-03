@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 28,
   "savedScienceDataEqual": true,
-  "htmlSha256": "edea27b3c3218120180e0e0377a469b530beeae7ac508809209b33e9428109ff",
+  "htmlSha256": "134d59d1e23f392eab873a36d2e2682b9cd8c2ff35521f2db08bf0b53da2131e",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "062e9c52a767c1431f9046fdabcac5b8299424f0a1f17ba8b26037bf2015263a",
+  "invariantiHtmlSha256": "bdea76a03e00af71b4061ccaf60b112550357e68f01fa0fe9ec4776379312909",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -163,8 +163,8 @@
     "matchesVersionBadge": true,
     "mobile390pxFits": true,
     "spaceAbovePx": [
-      40,
-      48
+      48,
+      56
     ]
   },
   "videoPresentation": {
