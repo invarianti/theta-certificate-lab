@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "63049f4fd2f3003473c8d3c8ba92b3b4cffa049ab1221cbc795627d8ae2339cc",
+  "htmlSha256": "e2fd7ba92ac223b8e4dad0cca668966758f3fd826df8b8707895e5e98b66cac0",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "8ab04736f73c45690412481004dc830a5a9e48bda860549bc8340e26eeaf69df",
+  "invariantiHtmlSha256": "ed0f7aa0cdf38bcbf5c023e124966458e9ad394ff8515f6cab1263326f29d9d9",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -56,6 +56,15 @@
     "browserCopyToast": "Copied to clipboard.",
     "browserVisualCheck": "PASS",
     "staticBuild": "PASS",
-    "embeddedAssetHashesChecked": 29
+    "embeddedAssetHashesChecked": 29,
+    "copyBrowserStates": {
+      "rest": "Transparent with black outline",
+      "hover": "Black circle with white outline"
+    },
+    "copyFrames": {
+      "desktop": 6,
+      "mobile390px": 6,
+      "codeOverlap": false
+    }
   }
 }

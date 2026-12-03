@@ -49,6 +49,40 @@ code,pre,.mono { font-family: var(--font-mono); }
 .status-badge--attention { background: var(--status-attention); color: var(--ia-black); }
 
 .tab .tab-icon { width: 20px; height: 20px; flex: 0 0 20px; }
-.copy { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 8px; border: none; border-radius: 8px; background: #000; color: #fff; flex-shrink: 0; }
-.copy:hover { background: #222; color: #fff; }
+.copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ia-black);
+  flex-shrink: 0;
+}
+.copy:hover,
+.copy:focus-visible {
+  background: var(--ia-black);
+  color: var(--ia-white);
+}
 .copy svg { display: block; width: 18px; height: 18px; }
+
+.code-frame {
+  position: relative;
+  min-height: 52px;
+  margin-top: 14px;
+  padding: 16px 54px 16px 16px;
+  background: var(--pale);
+  border-radius: 12px;
+}
+.code-frame.code-area { margin-top: 0; border-radius: 0; }
+.use-card .code-frame { margin: 18px -9px 0; }
+.code-frame .copy { position: absolute; top: 8px; right: 8px; }
+.code-frame .label { display: block; min-height: 28px; font-size: 12px; font-weight: 700; }
+.code-frame--labeled { padding-right: 16px; }
+.code-frame--labeled .label { padding-right: 38px; }
+@media (max-width: 600px) {
+  .code-frame .label { font-size: 11px; }
+}
