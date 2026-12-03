@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "11a57689eaa7c2a621ffb7482b1bba617904330fa5e0a28952dd9c53684f6b9c",
+  "htmlSha256": "e80983dc65cd26e5e4758f126fd3c6ba6a9768aa4189aad8bfe94d7a9361125d",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "00c995eb44db827adf682717f218010bf6a6cb54812b7a72adb34576e31dd2d9",
+  "invariantiHtmlSha256": "c109cfacd843dec8e54e70f1e87f85c36d960fde179d5a548786ebc48642944b",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -89,6 +89,11 @@
       3
     ],
     "statusNotice": "Shared yellow InfoBanner with CircleAlert icon and black text",
-    "mobile390px": "PASS"
+    "mobile390px": "PASS",
+    "statusNoticeIncludes": [
+      "Scoped scientific status",
+      "Study integration and saved results",
+      "8,192-cell replay acceptance scope"
+    ]
   }
 }

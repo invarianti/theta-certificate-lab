@@ -130,7 +130,8 @@ code,pre,.mono { font-family: var(--font-mono); }
   text-transform: uppercase;
 }
 .iaInfoBanner__body p { margin: 0; }
-.install-banner .iaInfoBanner__body { display: grid; gap: 8px; }
+.install-banner .iaInfoBanner__body,
+.implementation-details .iaInfoBanner__body { display: grid; gap: 8px; }
 .install-banner .code-frame { margin: 0; background: var(--ia-white); color: var(--ia-black); }
 .provenance-link {
   display: inline-flex;
