@@ -114,15 +114,15 @@
     },
     "experience/deployment-config.json": {
       "bytes": 905,
-      "sha256": "8bb06cf9b935905831a5b246e2c5fd984d5502d73bfcda4909ed72a5c3338247"
+      "sha256": "f5088a0252540d5a2c4781414fd9964f48561b329ffbadf89c484a4d8ab08f06"
     },
     "experience/huggingface-space/README.md": {
       "bytes": 936,
       "sha256": "76a789f1e4f77848fa648ce51c9afb7aea1d5aed8f46cab2721aeb1285d376de"
     },
     "experience/index.source.html": {
-      "bytes": 75291,
-      "sha256": "57dff96091f4808543872b313762144db0cc6773896229ffb78b852870de7caa"
+      "bytes": 76395,
+      "sha256": "4dc72e56bcba9ddde82e436ef52ada1c264b3f61a7a9f7e3673c685b6ba2d341"
     },
     "experience/inputs/SHA256SUMS": {
       "bytes": 300,
