@@ -106,15 +106,15 @@
     },
     "experience/deployment-config.json": {
       "bytes": 905,
-      "sha256": "c064790d8388dfb8d45e70c7e97b20d2e88e3fc787e8e082f0c2a24c9d231e56"
+      "sha256": "5cfcca1ce497352ffcc5007f70fcf2e38d2500f05dbcc505629c5f89ddfb9fd8"
     },
     "experience/huggingface-space/README.md": {
       "bytes": 890,
       "sha256": "9fab137ad15dc5318e3fb984cf66ff97de0b3500ce7670238fb5c2fe73cb0cbb"
     },
     "experience/index.source.html": {
-      "bytes": 74928,
-      "sha256": "ac52d1cdcdcd1d0f4f919e558ca4852cc6632980c0cd67fca2966ce793d28a9e"
+      "bytes": 75022,
+      "sha256": "07f07cdb8c15a5f2a33e05e451e9556e3c239e984cd31b9f9d8c01ae4343f84a"
     },
     "experience/inputs/SHA256SUMS": {
       "bytes": 300,
@@ -133,8 +133,8 @@
       "sha256": "01905fa514437c102cde565f4d81cd6950d840866be9ab4764eff3f618857c61"
     },
     "experience/landing.source.html": {
-      "bytes": 25311,
-      "sha256": "e5084c4ea6e01e35282c86917962886166e51933e0c357b0e54754dd3ea0cec6"
+      "bytes": 25405,
+      "sha256": "a9b5d97b5f7983047e5b84f2f5a4fa4fa0b5642d047edb2a46544007ce649acc"
     },
     "experience/typography.css": {
       "bytes": 10213,
