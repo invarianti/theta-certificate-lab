@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "b252fc9ab8b733cf8c3955af6532822df8cdee1629f64491461e91628bc67fa7",
+  "htmlSha256": "56b9c1212241df045eb75ccb28813096fe23d0d03b0694a8980d4a501afcb59e",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "be5c2be8310396c9fd3a43c74d2e1c26869f1f95a149db290edea26b0eda96f8",
+  "invariantiHtmlSha256": "2141b1a37c003d1aa1dba8b6804cc0b1f992e9e203b6f331c4102d030aa7cdd5",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -74,6 +74,9 @@
     "modalAppearance": "White panel, 2px black border, 6px backdrop blur",
     "mobile390px": "PASS",
     "keyboardDismissalAndFocusReturn": "PASS",
-    "invariantiRouteOpenAndClose": "PASS"
+    "invariantiRouteOpenAndClose": "PASS",
+    "sharedInfoBanner": "Blue with white text, Lucide Info icon, uppercase title",
+    "provenanceUnderline": "Hover and keyboard focus",
+    "horizontalDividers": "Set B blue #DFEAFF"
   }
 }
