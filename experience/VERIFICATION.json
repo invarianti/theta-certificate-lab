@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "3bc44ee289ab95b81a309ad45d92bd1f6f8306bfc8c15f28d6a1609cabbbefe5",
+  "htmlSha256": "11a57689eaa7c2a621ffb7482b1bba617904330fa5e0a28952dd9c53684f6b9c",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "fe755643d5a162e24a3157b5ba9e1d1a00733d0268fa3f5c38d2070c4572eb31",
+  "invariantiHtmlSha256": "00c995eb44db827adf682717f218010bf6a6cb54812b7a72adb34576e31dd2d9",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -79,5 +79,16 @@
     "provenanceUnderline": "Hover and keyboard focus",
     "horizontalDividers": "Set B blue #DFEAFF",
     "sectionBackground": "Transparent over white page"
+  },
+  "implementationDetails": {
+    "alwaysVisible": true,
+    "exitCodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "statusNotice": "Shared yellow InfoBanner with CircleAlert icon and black text",
+    "mobile390px": "PASS"
   }
 }

@@ -92,16 +92,24 @@ code,pre,.mono { font-family: var(--font-mono); }
   --ia-card-radius: 24px;
   --ia-stroke-frame: 2px;
 }
-/* Portable styles from Invarianti's status-surfaces.css for the blue InfoBanner. */
-.iaInfoBanner.iaInfoBanner--blue {
+.implementation-details { display: grid; gap: 16px; margin-top: 32px; }
+.implementation-details > h3 { font-size: clamp(20px, 2.6vw, 26px); }
+.implementation-details > p { margin: 0; }
+.implementation-details .data-table { margin: 0; }
+.implementation-details .data-table th:first-child { width: 1%; white-space: nowrap; }
+
+/* Portable styles from Invarianti's status-surfaces.css for InfoBanner. */
+.iaInfoBanner--blue { --status-frame-fill: var(--status-governed); --status-frame-text: var(--ia-white); }
+.iaInfoBanner--yellow { --status-frame-fill: var(--status-attention); --status-frame-text: var(--ia-black); }
+.iaInfoBanner {
   width: 100%;
   min-width: 0;
   margin: 0;
   padding: 18px 20px;
-  border: var(--ia-stroke-hairline, 1px) solid var(--status-governed);
+  border: var(--ia-stroke-hairline, 1px) solid var(--status-frame-fill);
   border-radius: var(--radius-xl, 22px);
-  background: var(--status-governed);
-  color: var(--ia-white);
+  background: var(--status-frame-fill);
+  color: var(--status-frame-text);
   font: 400 0.86rem/1.45 var(--font-mono, monospace);
   overflow-wrap: anywhere;
 }
@@ -121,8 +129,8 @@ code,pre,.mono { font-family: var(--font-mono); }
   letter-spacing: 0.088em;
   text-transform: uppercase;
 }
+.iaInfoBanner__body p { margin: 0; }
 .install-banner .iaInfoBanner__body { display: grid; gap: 8px; }
-.install-banner p { margin: 0; }
 .install-banner .code-frame { margin: 0; background: var(--ia-white); color: var(--ia-black); }
 .provenance-link {
   display: inline-flex;
