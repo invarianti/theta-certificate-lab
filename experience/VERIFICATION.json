@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "afb92546e1baf540effd21e976ad757db87aec1c49800ff4ef8a8c0f00943d1d",
+  "htmlSha256": "63049f4fd2f3003473c8d3c8ba92b3b4cffa049ab1221cbc795627d8ae2339cc",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "c0a40bce47c5cb49a81fd9623f6af277711c2229662e37a161e76b565417a524",
+  "invariantiHtmlSha256": "8ab04736f73c45690412481004dc830a5a9e48bda860549bc8340e26eeaf69df",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -48,5 +48,14 @@
     "attention": "yellow / black"
   },
   "localFrontendTypecheck": "PASS",
-  "localFrontendBuild": "PASS; 18.36s"
+  "localFrontendBuild": "PASS before icon-only HTML update; subsequent static experience build PASS",
+  "icons": {
+    "capabilityTabs": 5,
+    "copyButtons": 6,
+    "accessibleCopyLabels": true,
+    "browserCopyToast": "Copied to clipboard.",
+    "browserVisualCheck": "PASS",
+    "staticBuild": "PASS",
+    "embeddedAssetHashesChecked": 29
+  }
 }

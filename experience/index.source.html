@@ -16,6 +16,23 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 @media print{.header{position:static}.nav,.button,.copy,.presets,.range,.dialog,.toast{display:none!important}.wrap{width:100%}.hero{padding:25px 0;grid-template-columns:1fr 1fr}.hero h1{font-size:42px}.playground{box-shadow:none}.section{padding:30px 0}body{font-size:12px}.lab,.steps,.use-card,.video-section{break-inside:avoid}.video-section{margin-bottom:20px}.footer{padding:15px 0}.lab-more:not([open]){display:none}}
 </style>
+<!-- Copy icon: Lucide v0.468.0
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+-->
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -63,15 +80,15 @@
  <section class="wrap section" id="toolkit" aria-labelledby="toolkit-title">
   <div class="section-head"><div><div class="eyebrow">Five calculations / one toolkit</div><h2 id="toolkit-title">Choose the question<br>you need to answer.</h2></div><p>Explore the supplied examples, inspect their results, and take the same calculation into your own workflow.</p></div>
   <div class="tabs" role="tablist" aria-label="Toolkit examples">
-   <button id="tab-source" class="tab" role="tab" aria-selected="true" aria-controls="lab-panel" data-tab="source"><span class="tabnum">01</span>Source moments</button>
-   <button id="tab-calibration" class="tab" role="tab" aria-selected="false" aria-controls="lab-panel" data-tab="calibration" tabindex="-1"><span class="tabnum">02</span>Calibration</button>
-   <button id="tab-geometry" class="tab" role="tab" aria-selected="false" aria-controls="lab-panel" data-tab="geometry" tabindex="-1"><span class="tabnum">03</span>Geometry</button>
-   <button id="tab-refinement" class="tab" role="tab" aria-selected="false" aria-controls="lab-panel" data-tab="refinement" tabindex="-1"><span class="tabnum">04</span>Refinement</button>
-   <button id="tab-alias" class="tab" role="tab" aria-selected="false" aria-controls="lab-panel" data-tab="alias" tabindex="-1"><span class="tabnum">05</span>Alias budget</button>
+   <button id="tab-source" class="tab" role="tab" aria-selected="true" aria-controls="lab-panel" data-tab="source">__ICON_SOURCE__Source moments</button>
+   <button id="tab-calibration" class="tab" role="tab" aria-selected="false" aria-controls="lab-panel" data-tab="calibration" tabindex="-1">__ICON_CALIBRATION__Calibration</button>
+   <button id="tab-geometry" class="tab" role="tab" aria-selected="false" aria-controls="lab-panel" data-tab="geometry" tabindex="-1">__ICON_GEOMETRY__Geometry</button>
+   <button id="tab-refinement" class="tab" role="tab" aria-selected="false" aria-controls="lab-panel" data-tab="refinement" tabindex="-1">__ICON_REFINEMENT__Refinement</button>
+   <button id="tab-alias" class="tab" role="tab" aria-selected="false" aria-controls="lab-panel" data-tab="alias" tabindex="-1">__ICON_ALIAS__Alias budget</button>
   </div>
   <div class="lab" id="lab-panel" role="tabpanel" tabindex="0" aria-labelledby="tab-source">
    <div class="lab-main"><div class="lab-brief" id="lab-brief"></div><div class="lab-evidence" id="lab-evidence"></div></div>
-   <div class="code-area"><div class="code-head"><span class="label">RUN THIS EXAMPLE IN YOUR TERMINAL</span><button class="copy" data-copy="lab-command">Copy command</button></div><pre><code id="lab-command"></code></pre><p id="lab-command-note" class="code-note"></p></div>
+   <div class="code-area"><div class="code-head"><span class="label">RUN THIS EXAMPLE IN YOUR TERMINAL</span><button class="copy" data-copy="lab-command" aria-label="Copy example command" title="Copy example command"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></button></div><pre><code id="lab-command"></code></pre><p id="lab-command-note" class="code-note"></p></div>
    <details class="lab-more"><summary>Inspect the original result JSON</summary><pre id="lab-json"></pre></details>
   </div>
   <div class="lab-foot"><span>These are saved package examples. Selecting a tab does not run Python.</span><button class="text-link" id="lab-methods">Read the method</button></div>
@@ -89,11 +106,11 @@
    <div class="steps">
     <div class="step"><div class="step-title"><span class="step-n">1</span><h3>Install the downloaded wheel</h3></div><p>Open a terminal in the download folder. Use Python 3.10 or newer.</p>
      <div class="segmented" role="tablist" aria-label="Installation operating system"><button role="tab" aria-selected="true" data-os="unix" aria-controls="install-command">macOS / Linux</button><button role="tab" aria-selected="false" data-os="windows" aria-controls="install-command" tabindex="-1">Windows</button></div>
-     <div class="code-head"><span class="label">LOCAL INSTALL</span><button class="copy" data-copy="install-command">Copy</button></div><pre id="install-command"></pre>
+     <div class="code-head"><span class="label">LOCAL INSTALL</span><button class="copy" data-copy="install-command" aria-label="Copy install command" title="Copy install command"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></button></div><pre id="install-command"></pre>
     </div>
-    <div class="step"><div class="step-title"><span class="step-n">2</span><h3>Replay the reference once</h3></div><p>Copy the reference, then recompute its 8,192-cell enclosure.</p><div class="code-head"><span class="label">ONE SOURCE COMPUTATION</span><button class="copy" data-copy="first-run">Copy</button></div><pre id="first-run">theta-cert reference --cells 8192 --output local-results/original.json
+    <div class="step"><div class="step-title"><span class="step-n">2</span><h3>Replay the reference once</h3></div><p>Copy the reference, then recompute its 8,192-cell enclosure.</p><div class="code-head"><span class="label">ONE SOURCE COMPUTATION</span><button class="copy" data-copy="first-run" aria-label="Copy reference replay command" title="Copy reference replay command"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></button></div><pre id="first-run">theta-cert reference --cells 8192 --output local-results/original.json
 theta-cert verify local-results/original.json --output local-results/replay.json</pre></div>
-    <div class="step"><div class="step-title"><span class="step-n">3</span><h3>Keep both records</h3></div><p><code>original.json</code> is the source certificate. <code>replay.json</code> records the check. Read the explicit status and premises; retain both with your work.</p><details style="font-size:14px;margin-top:12px"><summary style="cursor:pointer;font-weight:700">Run the full five-part demo</summary><div class="code-head"><span class="label">INCLUDES ANOTHER FULL SOURCE REPLAY</span><button class="copy" data-copy="demo-command">Copy</button></div><pre id="demo-command">theta-cert demo --output-dir local-results/demo</pre><p>This is an alternative starting point. Running it after step 2 performs the source computation again.</p></details></div>
+    <div class="step"><div class="step-title"><span class="step-n">3</span><h3>Keep both records</h3></div><p><code>original.json</code> is the source certificate. <code>replay.json</code> records the check. Read the explicit status and premises; retain both with your work.</p><details style="font-size:14px;margin-top:12px"><summary style="cursor:pointer;font-weight:700">Run the full five-part demo</summary><div class="code-head"><span class="label">INCLUDES ANOTHER FULL SOURCE REPLAY</span><button class="copy" data-copy="demo-command" aria-label="Copy demo command" title="Copy demo command"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></button></div><pre id="demo-command">theta-cert demo --output-dir local-results/demo</pre><p>This is an alternative starting point. Running it after step 2 performs the source computation again.</p></details></div>
    </div>
   </div>
  </section>
@@ -116,7 +133,7 @@ for name, record in [("original", source), ("replay", result)]:
         json.dumps(record, indent=2) + "\n",
         encoding="utf-8"
     )
-print(result["status"])</pre><button class="copy" data-copy="python-code">Copy Python example</button><p class="annotation">The Python API defaults to consistency checking. <code>replay=True</code> requests the full grid recomputation.</p></article>
+print(result["status"])</pre><button class="copy" data-copy="python-code" aria-label="Copy Python example" title="Copy Python example"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></button><p class="annotation">The Python API defaults to consistency checking. <code>replay=True</code> requests the full grid recomputation.</p></article>
    <article class="use-card"><div class="eyebrow blue">For your own calibration model</div><h3>Declare the interval family.</h3><p>Download the example input into your working folder. Use exact strings for centers and radii, declare the tails, then cover every angle.</p><pre id="lag-code">import json
 from pathlib import Path
 from theta_cert.lags import (
@@ -131,7 +148,7 @@ Path("lag-result.json").write_text(
     json.dumps(certificate, indent=2) + "\n",
     encoding="utf-8"
 )
-print(certificate["status"])</pre><button class="copy" data-copy="lag-code">Copy Python example</button><button class="text-link" data-download="lag-input-negative" style="margin-left:12px">Example input JSON</button><p class="annotation">Use integers or exact strings such as <code>"1/10"</code>. Binary floating-point inputs are rejected.</p></article>
+print(certificate["status"])</pre><button class="copy" data-copy="lag-code" aria-label="Copy lag Python example" title="Copy lag Python example"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></button><button class="text-link" data-download="lag-input-negative" style="margin-left:12px">Example input JSON</button><p class="annotation">Use integers or exact strings such as <code>"1/10"</code>. Binary floating-point inputs are rejected.</p></article>
   </div>
   <div class="process" aria-label="Integration pattern">
    <div><div class="eyebrow">01 / Input</div><h4>Pin the question.</h4><p>Keep the exact source, coefficients, error model and requested limits.</p></div>

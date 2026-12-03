@@ -47,3 +47,8 @@ code,pre,.mono { font-family: var(--font-mono); }
 .status-badge--positive { background: var(--status-positive); color: var(--ia-white); }
 .status-badge--governed { background: var(--status-governed); color: var(--ia-white); }
 .status-badge--attention { background: var(--status-attention); color: var(--ia-black); }
+
+.tab .tab-icon { width: 20px; height: 20px; flex: 0 0 20px; }
+.copy { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 8px; border: none; border-radius: 8px; background: #000; color: #fff; flex-shrink: 0; }
+.copy:hover { background: #222; color: #fff; }
+.copy svg { display: block; width: 18px; height: 18px; }
