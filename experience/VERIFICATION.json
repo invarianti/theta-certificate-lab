@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "a9515a371de4877392b494f0fddd7f8dcbd428ea65ad1e9cf4ae9a987aeb1ee8",
+  "htmlSha256": "8d26c3e52b208c6f4e680d495b0c211d2aae4b43c01477ca402573dff80ac937",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "6702a0b5f3e26d7f9d903795ca6915277d5cfc8dc6c66d0fa6031b806df4c0e4",
+  "invariantiHtmlSha256": "4f7ec7892daebd7e3378b62a3166fbbde543ddc1ae8e5281ceb50ee411bff57b",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -106,7 +106,9 @@
       800,
       1024
     ],
-    "actionTargetsPreserved": true
+    "actionTargetsPreserved": true,
+    "pillButtonsWithoutIcons": true,
+    "tabIconsPreserved": 5
   },
   "bodyCopySize": {
     "reference": "Go from a quoted number\u2026",

@@ -96,7 +96,6 @@ action_icons = {
     'EXTERNAL': '<path d="M7 7h10v10M7 17 17 7"/>',
     'UP': '<path d="m5 12 7-7 7 7M12 19V5"/>',
     'RIGHT': '<path d="M5 12h14m-7-7 7 7-7 7"/>',
-    'TERMINAL': '<path d="m4 17 6-6-6-6m8 14h8"/>',
 }
 for key, paths in action_icons.items():
     icon = (
