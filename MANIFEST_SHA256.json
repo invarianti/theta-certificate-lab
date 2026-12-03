@@ -90,7 +90,7 @@
     },
     "experience/VERIFICATION.json": {
       "bytes": 5125,
-      "sha256": "9dd4a38288e1dd655a740fcd1de341bf6716de077c7a77e2dee304ae6f9a795d"
+      "sha256": "84612e5cd414294f44cff8fbcabb12f933f9e6e5d12850448109a26f27afe69e"
     },
     "experience/VIDEO_PLAN.md": {
       "bytes": 17191,
@@ -113,8 +113,8 @@
       "sha256": "420a4b2ca85bbadd1cf892dae759ddccf137cb6e698edc753793605d9887a91d"
     },
     "experience/index.source.html": {
-      "bytes": 71236,
-      "sha256": "8ab3427a3c3c39ac013853d925e1d834cf4cd9b67e860f148f3de0c22f423052"
+      "bytes": 71150,
+      "sha256": "633d640622a7409adace4480f9bae59ba0b7f4417353272528a7abe1cd7af37c"
     },
     "experience/inputs/SHA256SUMS": {
       "bytes": 300,
