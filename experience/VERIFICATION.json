@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "e2fd7ba92ac223b8e4dad0cca668966758f3fd826df8b8707895e5e98b66cac0",
+  "htmlSha256": "b252fc9ab8b733cf8c3955af6532822df8cdee1629f64491461e91628bc67fa7",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "ed0f7aa0cdf38bcbf5c023e124966458e9ad394ff8515f6cab1263326f29d9d9",
+  "invariantiHtmlSha256": "be5c2be8310396c9fd3a43c74d2e1c26869f1f95a149db290edea26b0eda96f8",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -51,7 +51,7 @@
   "localFrontendBuild": "PASS before icon-only HTML update; subsequent static experience build PASS",
   "icons": {
     "capabilityTabs": 5,
-    "copyButtons": 6,
+    "copyButtons": 7,
     "accessibleCopyLabels": true,
     "browserCopyToast": "Copied to clipboard.",
     "browserVisualCheck": "PASS",
@@ -66,5 +66,14 @@
       "mobile390px": 6,
       "codeOverlap": false
     }
+  },
+  "installAndProvenance": {
+    "alwaysVisibleSourceInstructions": true,
+    "sourceInstallCopyMobile": "PASS",
+    "provenanceIcon": "PASS",
+    "modalAppearance": "White panel, 2px black border, 6px backdrop blur",
+    "mobile390px": "PASS",
+    "keyboardDismissalAndFocusReturn": "PASS",
+    "invariantiRouteOpenAndClose": "PASS"
   }
 }

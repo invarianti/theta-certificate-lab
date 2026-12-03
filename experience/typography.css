@@ -86,3 +86,69 @@ code,pre,.mono { font-family: var(--font-mono); }
 @media (max-width: 600px) {
   .code-frame .label { font-size: 11px; }
 }
+
+:root {
+  --ia-card-blue: #dfeaff;
+  --ia-card-radius: 24px;
+  --ia-stroke-frame: 2px;
+}
+.install-banner {
+  display: grid;
+  gap: 12px;
+  padding: clamp(16px, 3vw, 24px);
+  border: 1px solid var(--blue);
+  border-radius: 16px;
+  background: var(--ia-card-blue);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.install-banner h3 { font-size: 18px; letter-spacing: -0.02em; }
+.install-banner p { margin: 0; }
+.install-banner .code-frame { margin: 0; background: var(--ia-white); }
+.provenance-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; text-align: left; }
+.provenance-link svg { flex: none; }
+
+.dialog {
+  width: min(42rem, calc(100% - 32px));
+  max-height: min(82dvh, 46rem);
+  padding: 0;
+  border: var(--ia-stroke-frame) solid var(--ia-black);
+  border-radius: var(--ia-card-radius);
+  background: var(--ia-white);
+  color: var(--ia-black);
+  overscroll-behavior: contain;
+}
+.dialog::backdrop {
+  background: rgb(255 255 255 / 0.18);
+  -webkit-backdrop-filter: blur(6px) saturate(106%);
+  backdrop-filter: blur(6px) saturate(106%);
+}
+.dialog-header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: clamp(14px, 3vw, 24px);
+  background: var(--ia-white);
+  border-bottom: 1px solid var(--line);
+}
+.dialog-header h3 { font-size: clamp(16px, 3vw, 20px); overflow-wrap: anywhere; }
+.dialog-header button {
+  display: grid;
+  place-items: center;
+  flex: 0 0 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ia-black);
+}
+.dialog-header button:hover { background: var(--ia-black); color: var(--ia-white); }
+.dialog-body {
+  padding: clamp(14px, 3vw, 24px);
+  font: clamp(12px, 2vw, 14px)/1.75 var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
