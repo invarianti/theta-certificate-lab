@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 28,
   "savedScienceDataEqual": true,
-  "htmlSha256": "074ab85766ce3f688201933fe614f86c77ad1e7f0a2269bb65e5886f179f2336",
+  "htmlSha256": "2b906964c3364a92cce916cdbe4de5874fef40482a1e311ae242ea6f694c9bfc",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "bc993d2c3994b3867d07d74a6ee7381bf344a7b866afdc5298e3618c50bcad09",
+  "invariantiHtmlSha256": "ab012b569eaa73642ae98f803c1babc9322046662815c41e10c0c0a84af5ccbb",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -202,5 +202,10 @@
     "mobile390pxFits": true,
     "keyboardFocusUnderline": true,
     "embeddedBytesPreserved": true
+  },
+  "replayScopeBanner": {
+    "style": "Shared yellow InfoBanner",
+    "exactCopyPreserved": true,
+    "browserComputedStyle": "PASS"
   }
 }

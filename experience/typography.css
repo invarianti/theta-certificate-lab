@@ -129,6 +129,7 @@ code,pre,.mono { font-family: var(--font-mono); }
   letter-spacing: 0.088em;
   text-transform: uppercase;
 }
+.iaInfoBanner.replay-scope { margin-top: 23px; }
 .iaInfoBanner__body p { margin: 0; }
 .install-banner .iaInfoBanner__body,
 .implementation-details .iaInfoBanner__body { display: grid; gap: 8px; }
