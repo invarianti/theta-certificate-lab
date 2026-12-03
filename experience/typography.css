@@ -1,0 +1,49 @@
+
+:root {
+  --font-display: "Orbitron", "Audiowide", "Michroma", "Chakra Petch", "Rajdhani", system-ui, sans-serif;
+  --font-ui: "Chakra Petch", "Rajdhani", "IBM Plex Mono", "JetBrains Mono", "Roboto Mono", monospace;
+  --font-body: "IBM Plex Mono", "JetBrains Mono", "Roboto Mono", "Chakra Petch", monospace;
+  --font-mono: "IBM Plex Mono", "JetBrains Mono", "Roboto Mono", monospace;
+  --sans: var(--font-body);
+  --mono: var(--font-mono);
+}
+body { font-family: var(--font-body); }
+h1,h2,h3,h4,.brand { font-family: var(--font-display); }
+button,.button,.tab,.nav,summary,input,select { font-family: var(--font-ui); }
+code,pre,.mono { font-family: var(--font-mono); }
+
+:root { --ia-radius-xs: 8px; --ia-white: #fff; --ia-black: #000; --status-neutral-inverse: color-mix(in srgb, var(--ia-black) 90%, var(--ia-white) 10%); }
+.status-badge {
+  background: var(--status-neutral-inverse);
+  color: var(--ia-white);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 24px;
+  border: none;
+  outline: none;
+  border-radius: var(--ia-radius-xs);
+  padding: 0.28rem 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 720;
+  letter-spacing: 0.011em;
+  text-transform: uppercase;
+  max-width: 100%;
+  line-height: 1.25;
+  overflow-wrap: normal;
+  text-align: left;
+  white-space: nowrap;
+}
+.status-badge { font-family: var(--font-mono); }
+
+:root {
+  --ia-green: #00C243;
+  --ia-blue: #005BFF;
+  --ia-yellow: #FFD400;
+  --status-positive: color-mix(in srgb, var(--ia-green) 90%, var(--ia-white) 10%);
+  --status-governed: color-mix(in srgb, var(--ia-blue) 90%, var(--ia-white) 10%);
+  --status-attention: color-mix(in srgb, var(--ia-yellow) 90%, var(--ia-white) 10%);
+}
+.status-badge--positive { background: var(--status-positive); color: var(--ia-white); }
+.status-badge--governed { background: var(--status-governed); color: var(--ia-white); }
+.status-badge--attention { background: var(--status-attention); color: var(--ia-black); }

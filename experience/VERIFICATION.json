@@ -35,10 +35,16 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "bd19a2ebfd596aa22551d3c24544aab04e95708528a54cbd0b7eeae9d69dee32",
+  "htmlSha256": "521318fb5ba136140c5456e4f8cfda1499be5c880bf65db25c1f34f122a00c2b",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "354e7c7dde2d811e04b9ae6bcc3e17b07f9d7cf967421f429ccb5c27f68d14f6",
+  "invariantiHtmlSha256": "bb80359d4b0207b53396128fb9b0699de2fa8e5444609c19c6e370b742b76cf5",
   "standaloneAttributionRetained": true,
-  "invariantiFooterAttributionRemoved": true
+  "invariantiFooterAttributionRemoved": true,
+  "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
+  "badgeStyles": {
+    "live": "governed blue / white",
+    "certified": "positive green / white",
+    "attention": "yellow / black"
+  }
 }

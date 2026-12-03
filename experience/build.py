@@ -84,7 +84,7 @@ assets['release-checksums']=asset(ROOT/'inputs/SHA256SUMS',mime='text/plain;char
 def json_for_html(value):
     return json.dumps(value,separators=(',',':')).replace('<','\\u003c')
 thumbnail_src='data:image/png;base64,'+assets['thumbnail']['data']
-html=(ROOT/'index.source.html').read_text()
+html=(ROOT/'index.source.html').read_text().replace('</style>', (ROOT/'typography.css').read_text()+'</style>', 1)
 html=html.replace('__APP_DATA__',json_for_html(data)).replace('__APP_ASSETS__',json_for_html(assets)).replace('__THUMBNAIL_SRC__',thumbnail_src)
 (ROOT/'Theta_Certificate_Lab_Experience_R2.html').write_text(html)
 (ROOT/'dist/index.html').write_text(html)
@@ -97,7 +97,7 @@ if removed != 1:
 landing_source=ROOT/'landing.source.html'
 if landing_source.exists():
     config=json.loads((ROOT/'deployment-config.json').read_text())
-    landing=landing_source.read_text().replace('__THUMBNAIL_SRC__',thumbnail_src)
+    landing=landing_source.read_text().replace('</style>', (ROOT/'typography.css').read_text()+'</style>', 1).replace('__THUMBNAIL_SRC__',thumbnail_src)
     landing=landing.replace('__DEPLOYMENT_CONFIG__',json_for_html(config)).replace('__LAB_HTML_BASE64__',base64.b64encode(html.encode()).decode())
     (ROOT/'Invarianti_Theta_Lab_Page_R2.html').write_text(landing)
     (ROOT/'dist/invarianti.html').write_text(landing)
