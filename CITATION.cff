@@ -3,6 +3,7 @@ message: "Cite this software and the mathematical source used by your calculatio
 type: software
 title: "Theta Certificate Lab"
 version: "0.1.0"
+date-released: "2026-12-03"
 repository-code: "https://github.com/invarianti/theta-certificate-lab"
 license: MIT
 authors:

@@ -17,8 +17,8 @@
       "sha256": "6c6bde3c9d80bcfbb8f4737c20973a4f1dcc08e373d42c39885650b15cd46024"
     },
     "CITATION.cff": {
-      "bytes": 1046,
-      "sha256": "4cad7c8f2e26a246fced9880695e4a794c6395b8fc808f609b52ebbaf8c8b486"
+      "bytes": 1074,
+      "sha256": "ba856a0485bfe9d384c7c167c59cc8619469ce5d9dfdd65a09360e68266d3d06"
     },
     "CONTRIBUTING.md": {
       "bytes": 1207,
@@ -57,8 +57,8 @@
       "sha256": "25647e371a8721fe96294f85a588226fdad2f06729196feb71055a92ea3d7030"
     },
     "docs/RELEASING.md": {
-      "bytes": 1189,
-      "sha256": "5378ee6ff73fae7c355b8875a3de27713fd4d764902db0feb5fd6a67402a3088"
+      "bytes": 1252,
+      "sha256": "8c6cc6fc6adca00861d8b9504269288b9c3a8b92b7fe7aa134c05099b1a70d8f"
     },
     "docs/VERIFICATION_SCOPE.md": {
       "bytes": 4382,

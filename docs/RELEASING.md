@@ -17,7 +17,7 @@ theta-cert verify reference.json --output replay.json
 
 Compare the complete replay JSON with `reports/demo/source_replay.json`.
 Release acceptance requires the GitHub Actions runs on the exact candidate,
-comparison of its remote tree and downloaded assets, and approval of public
-scope. Record the actual publication date in the citation when releasing.
+comparison of its remote tree and downloaded assets, and the approved
+repository visibility. Version 0.1.0 is released in the private repository. Record the actual publication date in the citation when releasing.
 Attach the source archive, wheel, successor verification receipt and SHA-256
 checksums. The MIT scope and article attribution are in LICENSE and NOTICE.
