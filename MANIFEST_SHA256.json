@@ -89,8 +89,8 @@
       "sha256": "19dcfa0ed4a3ab53d388d818f133a6ec0a2611e16f29ceea4441e1381a1b2542"
     },
     "experience/VERIFICATION.json": {
-      "bytes": 5125,
-      "sha256": "84612e5cd414294f44cff8fbcabb12f933f9e6e5d12850448109a26f27afe69e"
+      "bytes": 5449,
+      "sha256": "a970203cc9c053ba7cb85710757ebfa328c222f0fe5d22bdb0cf39b0726e5f6d"
     },
     "experience/VIDEO_PLAN.md": {
       "bytes": 17191,
@@ -113,8 +113,8 @@
       "sha256": "420a4b2ca85bbadd1cf892dae759ddccf137cb6e698edc753793605d9887a91d"
     },
     "experience/index.source.html": {
-      "bytes": 71150,
-      "sha256": "633d640622a7409adace4480f9bae59ba0b7f4417353272528a7abe1cd7af37c"
+      "bytes": 71287,
+      "sha256": "5ceaefe4c683e0e24ba323e12cb9dc5d56b27baf1c8ebb80c966205724387ac8"
     },
     "experience/inputs/SHA256SUMS": {
       "bytes": 300,
@@ -137,8 +137,8 @@
       "sha256": "8131a652bbe764461d45a03f618f5f362bd3c5c247d46aa640c1229daef3c738"
     },
     "experience/typography.css": {
-      "bytes": 7432,
-      "sha256": "92dbb9442a21bc4a33999939ebc6b3cc506754a1157d2a6d11b4e6b1cd0c89b6"
+      "bytes": 9975,
+      "sha256": "11c05898244c4313f009b397dd6eed0efa34d1891ea1efea6689cb07001d7e4a"
     },
     "pyproject.toml": {
       "bytes": 1020,

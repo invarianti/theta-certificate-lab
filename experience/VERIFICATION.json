@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 28,
   "savedScienceDataEqual": true,
-  "htmlSha256": "a02c47905e9de0f8f2ab68eecb3f499887a2d66635d41b4d5d2e7e906dd76e07",
+  "htmlSha256": "963a0470f7ce02976484ef371021bd7a8d1ae4094bd64d467f1bf80114806990",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "a72b662bb413b17932ff79567753ffb8128fd9ce8df76d0dc8bcd1df0a42f134",
+  "invariantiHtmlSha256": "5d5c068ee33ed6285d8abfca945b28bc02cbb72ab37e5ee5dfc052b63867ef7d",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -167,5 +167,20 @@
     "artwork": "Borderless preview artwork",
     "productionNotes": "Removed from the page and embedded downloads",
     "playback": "No verified video supplied"
+  },
+  "studyRadiusControl": {
+    "sharedStyle": "Interactive Study white track and cyan thumb",
+    "exactReadout": "Rational fraction",
+    "all31SliderValuesAtViewportWidths": [
+      320,
+      390,
+      960,
+      1280
+    ],
+    "resultHeightConstantAtEachWidth": true,
+    "resultGapPx": [
+      16,
+      24
+    ]
   }
 }
