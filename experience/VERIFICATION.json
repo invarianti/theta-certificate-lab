@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 28,
   "savedScienceDataEqual": true,
-  "htmlSha256": "7a2940369d323bf4df0f0652fdca138d09b3a1ef7b135098ae4c7f4eb0329980",
+  "htmlSha256": "edea27b3c3218120180e0e0377a469b530beeae7ac508809209b33e9428109ff",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "84cbf0f0ba30cd03bfd7e4e25b414a52241c299676a82e23684a643495521613",
+  "invariantiHtmlSha256": "062e9c52a767c1431f9046fdabcac5b8299424f0a1f17ba8b26037bf2015263a",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -161,7 +161,11 @@
       "MIT software"
     ],
     "matchesVersionBadge": true,
-    "mobile390pxFits": true
+    "mobile390pxFits": true,
+    "spaceAbovePx": [
+      40,
+      48
+    ]
   },
   "videoPresentation": {
     "artwork": "Borderless preview artwork",
