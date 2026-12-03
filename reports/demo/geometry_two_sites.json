@@ -1,0 +1,81 @@
+{
+  "absolute_operator_error_radius": "1/10000000",
+  "conditional_G_comparison": {
+    "absolute_model": "operator norm of reported_G - exact_G is at most eta",
+    "error_models_combined": false,
+    "one_radius_model": "-epsilon H <= reported_G - exact_G <= epsilon H",
+    "premises": [
+      "Riemann Hypothesis, kept as an external dependency",
+      "D2 exact source/Fourier normalization and all-tilt reserve theorem",
+      "the source-moment certificate and its stated written analytic premises"
+    ],
+    "q_scope": "q >= 0",
+    "statement": "G_q(t) >= (9/(400*pi)) H_t for q >= 0",
+    "two_radius_model": "an alternative G is also within epsilon H of the same report"
+  },
+  "gamma_interval": [
+    "716197243913529010959976935176314629155068405832054019364503048265035589354019e-80",
+    "716197243913529010959976935176314629155068405832054019364503048265035589354020e-80"
+  ],
+  "geometry_evidence": "integer interval arithmetic and the exponential Gram identity",
+  "lambda_min_interval": [
+    "33746582977252620751806803568727070135860443799103113665589076054824447782151e-80",
+    "33746582977252620751806803568727070135860443799103113665589076054824447782210e-80"
+  ],
+  "lambda_min_method": "exact two-site formula 1 - abs(sinc((t1-t0)/2))",
+  "lean_verified": false,
+  "matrix_definition": "H_ij = sinc((t_j-t_i)/2), sinc(0)=1",
+  "matrix_intervals": [
+    [
+      [
+        "100000000000000000000000000000000000000000000000000000000000000000000000000000000e-80",
+        "100000000000000000000000000000000000000000000000000000000000000000000000000000000e-80"
+      ],
+      [
+        "99966253417022747379248193196431272929864139556200896886334410923945175552217790e-80",
+        "99966253417022747379248193196431272929864139556200896886334410923945175552217849e-80"
+      ]
+    ],
+    [
+      [
+        "99966253417022747379248193196431272929864139556200896886334410923945175552217790e-80",
+        "99966253417022747379248193196431272929864139556200896886334410923945175552217849e-80"
+      ],
+      [
+        "100000000000000000000000000000000000000000000000000000000000000000000000000000000e-80",
+        "100000000000000000000000000000000000000000000000000000000000000000000000000000000e-80"
+      ]
+    ]
+  ],
+  "notes": [
+    "Relative-error and absolute-error outputs are separate models, not accumulated errors.",
+    "A nonpositive lower bound is inconclusive and does not prove a negative exact source.",
+    "Repeated sites give a null direction in ordinary coordinates; relative bounds still apply.",
+    "The sites are chosen observation coordinates, not Riemann Xi zero locations.",
+    "No Lean proof, numerical eigensolver, or physical calibration is claimed."
+  ],
+  "ordinary_coefficient_margin_interval": [
+    "231692097198075412674570004390445754790965237168351400815085012916016301208e-80",
+    "231692097198075412674570004390445754790965237168351400815085012916016301210e-80"
+  ],
+  "ordinary_coefficient_margin_status": "CERTIFIED_POSITIVE_LOWER_BOUND",
+  "relative_error_radius": "1/1000",
+  "relative_one_radius_coefficient": [
+    "616197243913529010959976935176314629155068405832054019364503048265035589354019e-80",
+    "616197243913529010959976935176314629155068405832054019364503048265035589354020e-80"
+  ],
+  "relative_one_radius_status": "CERTIFIED_POSITIVE_LOWER_BOUND",
+  "relative_two_radius_coefficient": [
+    "516197243913529010959976935176314629155068405832054019364503048265035589354019e-80",
+    "516197243913529010959976935176314629155068405832054019364503048265035589354020e-80"
+  ],
+  "relative_two_radius_status": "CERTIFIED_POSITIVE_LOWER_BOUND",
+  "schema": "theta-cert-geometry-v1",
+  "site_count": 2,
+  "sites": [
+    "0",
+    "9/100"
+  ],
+  "sites_distinct": true,
+  "status": "CERTIFIED_ARITHMETIC_BOUNDS"
+}

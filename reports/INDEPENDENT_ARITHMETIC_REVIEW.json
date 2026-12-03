@@ -1,0 +1,59 @@
+{
+  "schema": "theta-cert-independent-arithmetic-review-v1",
+  "reviewer": "theta_geometry_refinement agent; not author of reviewed arithmetic or moment modules",
+  "verdict": "ACCEPTED_WITH_EXPLICIT_WRITTEN_PREMISES",
+  "file_bindings": {
+    "src/theta_cert/arithmetic.py": "699cef8b38b9a8a5891dffc42c28dbea2d66e4c1e2769b4bd0cc9890e1d33f46",
+    "src/theta_cert/moments.py": "d07e10e338b480250adcf256601fe3fbe28948242406ca27f0f58eeac6806a23",
+    "src/theta_cert/data/reference/certify_source_moments.py": "d6f077022a56dd5c16ec55a59c1cb444afbddfcf1978c3d38f6a7b3c55fb5c48",
+    "tests/test_arithmetic.py": "ed81c6eda01a7d48cf7545a8f97a16f6ddd811fa954d1ade4bc42a753034bc68",
+    "tests/test_moments.py": "2839ef6c958d5cbb21897ac5df80f2f90b8bdd33dc669cec95c642730f318c76"
+  },
+  "legacy_source_byte_identity": true,
+  "source_review": [
+    "Integer endpoint rounding was checked for addition, subtraction, multiplication, positive and negative division, powers, absolute value and square roots.",
+    "Machin identity uses alternating-series endpoint enclosures; sign-sensitive subtraction of the second arctangent remains interval-safe.",
+    "Exponential Taylor tail uses the first omitted term and geometric ratio <=x/142 after reduction to [0,1], followed by interval squaring.",
+    "Safe underflow uses e>8/3 and (3/8)^200<10^-80, retaining upper endpoint 10^-80 rather than zero.",
+    "Trig reduction encloses midpoint-2*k*pi using the pi interval. The input interval radius is added via the unit Lipschitz bound; sine degree119 has remainder |x|^121/121!, cosine degree118 has remainder |x|^120/120!.",
+    "The sinc remainder follows by integrating the cosine remainder, giving |x|^120/121!; zero is handled without division.",
+    "Moment generator matches retained source-prefix, relative tail and monotone rectangle calculation. Analytic monotonicity, evenness and Gaussian/source-tail identities remain written premises.",
+    "The moment identities B0*B2 and B0*B4-B2^2 and the central lower expression A-V/8 were independently rederived from the source convolution.",
+    "Consistency-only verification cannot authenticate source moments. The existing coherent-forgery control passes only CONSISTENCY_ONLY and fails full source-grid replay.",
+    "Malformed metadata, premise removal, incorrect hashes, extra fields and noncanonical endpoints are rejected. Coarse insufficient meshes report INCONCLUSIVE."
+  ],
+  "executed_unit_test_results": [
+    {
+      "command": "PYTHONPATH=src python3 -m unittest discover -s tests -p test_arithmetic.py -v",
+      "exit_code": 0,
+      "output": "test_exact_fraction_arithmetic (test_arithmetic.ArithmeticTests.test_exact_fraction_arithmetic) ... ok\ntest_input_failures (test_arithmetic.ArithmeticTests.test_input_failures) ... ok\ntest_known_trigonometric_points (test_arithmetic.ArithmeticTests.test_known_trigonometric_points) ... ok\ntest_sqrt_square_constraints (test_arithmetic.ArithmeticTests.test_sqrt_square_constraints) ... ok\ntest_sub_precision_arguments_remain_enclosed (test_arithmetic.ArithmeticTests.test_sub_precision_arguments_remain_enclosed) ... ok\ntest_underflow_is_interval_not_zero (test_arithmetic.ArithmeticTests.test_underflow_is_interval_not_zero) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.029s\n\nOK\n"
+    },
+    {
+      "command": "PYTHONPATH=src python3 -m unittest discover -s tests -p test_moments.py -v",
+      "exit_code": 0,
+      "output": "test_cell_counts_are_explicit_integers (test_moments.MomentCertificateTests.test_cell_counts_are_explicit_integers) ... ok\ntest_coarse_grid_is_inconclusive_not_a_negative_source (test_moments.MomentCertificateTests.test_coarse_grid_is_inconclusive_not_a_negative_source) ... ok\ntest_full_replay_rejects_algebraically_consistent_forgery (test_moments.MomentCertificateTests.test_full_replay_rejects_algebraically_consistent_forgery) ... ok\ntest_inconsistent_derived_formula_is_rejected (test_moments.MomentCertificateTests.test_inconsistent_derived_formula_is_rejected) ... ok\ntest_malformed_noncanonical_or_reversed_endpoints_are_rejected (test_moments.MomentCertificateTests.test_malformed_noncanonical_or_reversed_endpoints_are_rejected) ... ok\ntest_metadata_assumption_and_tail_tampering_is_rejected (test_moments.MomentCertificateTests.test_metadata_assumption_and_tail_tampering_is_rejected) ... ok\ntest_original_records_have_same_algebra_but_are_not_replayed (test_moments.MomentCertificateTests.test_original_records_have_same_algebra_but_are_not_replayed) ... ok\ntest_reference_selection_and_replay_flag_are_checked (test_moments.MomentCertificateTests.test_reference_selection_and_replay_flag_are_checked) ... ok\ntest_refinement_reference_intervals_are_nested (test_moments.MomentCertificateTests.test_refinement_reference_intervals_are_nested) ... ok\ntest_unknown_and_missing_fields_are_rejected (test_moments.MomentCertificateTests.test_unknown_and_missing_fields_are_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.531s\n\nOK\n"
+    }
+  ],
+  "exploratory_transcendental_crosschecks": {
+    "status": "PASS",
+    "precision_decimal_digits": 160,
+    "counts": {
+      "sin": 99,
+      "cos": 99,
+      "sinc": 14,
+      "exp": 10,
+      "sqrt": 6,
+      "pi": 1
+    },
+    "library": "mpmath 1.3.0",
+    "role": "independent numerical error detection, not a proof of enclosure"
+  },
+  "limitations": [
+    "This receipt records source review and executed Python checks, not Lean kernel validation.",
+    "Full8192/16384 source-grid replay is assigned to the coordinator and is not claimed by this receipt.",
+    "No proof of RH, zeta-zero spacing, prime-counting improvement, or physical instrument correspondence is inferred.",
+    "As documented, callers accepting untrusted certificate mesh counts must impose a job budget; no server is exposed."
+  ],
+  "new_Lean_runs": 0,
+  "parent_campaign_credit": 0
+}

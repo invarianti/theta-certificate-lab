@@ -1,0 +1,58 @@
+{
+  "RH_required": false,
+  "angle_domain": "[0, pi]; reflection covers [pi, 2*pi]",
+  "cells": [],
+  "evidence": "outward_integer_arithmetic_with_written_symbol_and_Lipschitz_proof",
+  "finite_part_lipschitz_constant": "3/5",
+  "input": {
+    "a": [
+      "1"
+    ],
+    "b": [
+      "2/5"
+    ],
+    "delta": [
+      "1/5"
+    ],
+    "epsilon": [
+      "0"
+    ],
+    "schema": "theta-cert-lags-v1",
+    "tails": {
+      "mode": "zero"
+    }
+  },
+  "input_sha256": "2aebb65293a916268c34fe7f8952b9db6731a81d616eefd9aa063367d75a3eac",
+  "max_cells": 4096,
+  "new_Lean_verification": false,
+  "schema": "theta-cert-lag-certificate-v1",
+  "status": "NEGATIVE_WITNESS",
+  "uniform_tail_penalty": "0",
+  "witness": {
+    "a": [
+      "1"
+    ],
+    "angle_pi_multiple": "0",
+    "b": [
+      "3/5"
+    ],
+    "gauged_symbol_diagonal_interval": [
+      "1",
+      "1"
+    ],
+    "gauged_symbol_off_diagonal_interval": [
+      "6/5",
+      "6/5"
+    ],
+    "rayleigh_quotient_interval": [
+      "-1/5",
+      "-1/5"
+    ],
+    "scope": "One admitted coefficient sequence and one angle; a symbol witness, not an explicit finite train.",
+    "unmodeled_coefficients": "all_zero",
+    "vector": [
+      1,
+      -1
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema": "theta-cert-release-verification-v1",
+  "software": "Theta Certificate Lab",
+  "version": "0.1.0",
+  "prepared_date": "2026-11-30",
+  "status": "PREPARED_AND_LOCALLY_VERIFIED",
+  "author": "Khalig Isgandarov",
+  "license": "MIT",
+  "unit_tests": {
+    "run": 74,
+    "passed": 74,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "python_version": "3.12.14",
+    "receipt": "reports/UNIT_TESTS.json"
+  },
+  "source_reproduction": {
+    "cells": [
+      8192,
+      16384
+    ],
+    "all_mathematical_intervals": "exact_matches",
+    "refinement_nested": true,
+    "receipt": "reports/moment-reproduction.json"
+  },
+  "package": {
+    "wheel": "theta_certificate_lab-0.1.0-py3-none-any.whl",
+    "bytes": 37142,
+    "sha256": "0c6e3b8b528be59d3abb89d726181f210e75e873078cbd05270f9d2ed0bbc4de",
+    "runtime_dependencies": [],
+    "python_requires": ">=3.10",
+    "offline_isolated_installation": "passed",
+    "full_installed_demo": "passed on identical runtime payload; final wheel reinstalled and entry point checked",
+    "receipt": "reports/INDEPENDENT_CLI_PACKAGE_REVIEW.json"
+  },
+  "independent_reviews": {
+    "reports/INDEPENDENT_ARITHMETIC_REVIEW.json": {
+      "sha256": "d455d3721074004561954a53999065319dd6d95aa15f3246a3ec3a83d522f67f",
+      "verdict": "ACCEPTED_WITH_EXPLICIT_WRITTEN_PREMISES"
+    },
+    "reports/INDEPENDENT_LAG_REVIEW.json": {
+      "sha256": "d5430f2cc80cf676fb8fbdbf107ce682c6de0d873045cac427e9d859a2ef386e",
+      "verdict": "ACCEPTED_WITH_DOCUMENTED_SCOPE"
+    },
+    "reports/INDEPENDENT_CLI_PACKAGE_REVIEW.json": {
+      "sha256": "53dbb0695bb129f95f0fd5ccef965b6e70bf361d74b8f1a1e87443b2f8ab3faf",
+      "verdict": "ACCEPTED_FOR_PREPARED_RELEASE_AT_STATED_SCOPE"
+    }
+  },
+  "selected_results": {
+    "source_floor": "m0(x)>9/200 for |x|<=1/2 under written source premises; RH not used in source computation",
+    "calibration_example": "center b0=2/5 positive; admitted b0=3/5 has symbol Rayleigh quotient -1/5 at theta=0",
+    "narrow_dip": "one-cell INCONCLUSIVE; subdivision certifies negative at pi/8",
+    "registered_refinement": "h=9/200, delta=1e-20, N=1e22: certified upper bound < -8.29e-21",
+    "automatic_sufficient_dimension": "1690909779215695115488",
+    "automatic_dimension_is_minimal": false
+  },
+  "root_mathematical_review": {
+    "scope": "Source normalization and derived geometry/refinement code against D2 mathematical text; mathematical review, not Lean kernel replay",
+    "gamma": "9/(400*pi)",
+    "one_radius": "gamma-epsilon",
+    "two_radius": "gamma-2*epsilon",
+    "absolute_error": "gamma*lambda_min(H)-eta",
+    "matrix_allocated_for_refinement": false,
+    "refinement_q_domain": [
+      "0",
+      "1/4"
+    ],
+    "source_archive_sha256": "887840d90d124e790b92d68b0ce2d7762754fe3e37d624b8cea1926a430456e6"
+  },
+  "evidence_limits": {
+    "new_Lean_runs": 0,
+    "HB_theorems_newly_kernel_verified": false,
+    "remote_GitHub_CI_run": false,
+    "GitHub_repository_created": false,
+    "PyPI_release": false,
+    "physical_calibration": false,
+    "campaign_closure_credit": 0,
+    "hashes_are_mathematical_proofs": false,
+    "source_and_transfer_analytic_premises": "explicit written inputs, not silently discharged by arithmetic"
+  },
+  "publication": {
+    "state": "prepared source package; destination not selected",
+    "suggested_repository_name": "theta-certificate-lab",
+    "scope": "this explicitly included code, data and documentation; full article, films and private campaigns excluded"
+  }
+}

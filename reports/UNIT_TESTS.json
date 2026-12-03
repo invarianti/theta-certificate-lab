@@ -1,0 +1,32 @@
+{
+  "schema": "theta-cert-unit-test-run-v1",
+  "python_version": "3.12.14",
+  "tests_run": 74,
+  "errors": 0,
+  "failures": 0,
+  "skipped": 0,
+  "success": true,
+  "elapsed_seconds": 0.751069,
+  "source_sha256": {
+    "src/theta_cert/__init__.py": "eb9b88ada713c8cf6d6b101af5c6a325997b927ab2537a16c78f481995e5afa4",
+    "src/theta_cert/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/theta_cert/arithmetic.py": "699cef8b38b9a8a5891dffc42c28dbea2d66e4c1e2769b4bd0cc9890e1d33f46",
+    "src/theta_cert/cli.py": "d61077b7c9089f713b2c583e90578e33f9d1982f4f419955c5e3dddf77339c10",
+    "src/theta_cert/data/__init__.py": "b66fe1ad409fdf1530107cb6ca790c57adb11e28ea50630648c75fe6c43e5997",
+    "src/theta_cert/data/reference/__init__.py": "b66fe1ad409fdf1530107cb6ca790c57adb11e28ea50630648c75fe6c43e5997",
+    "src/theta_cert/data/reference/certify_source_moments.py": "d6f077022a56dd5c16ec55a59c1cb444afbddfcf1978c3d38f6a7b3c55fb5c48",
+    "src/theta_cert/geometry.py": "33f145550f2c1a8a5b6c37ee21d3e36c2e690a2857e186e3624cbb55323feaa9",
+    "src/theta_cert/lags.py": "cdfd062616112dddd2d9f418a86ea4fc63d950903d4f069bbe5e1e011e46b0ab",
+    "src/theta_cert/moments.py": "d07e10e338b480250adcf256601fe3fbe28948242406ca27f0f58eeac6806a23",
+    "src/theta_cert/refinement.py": "16bfa7524d1d99aa8f111df7ab981ae9ff55a780842bbabaea3c53c54b8bbf49"
+  },
+  "test_sha256": {
+    "tests/test_arithmetic.py": "ed81c6eda01a7d48cf7545a8f97a16f6ddd811fa954d1ade4bc42a753034bc68",
+    "tests/test_cli_review.py": "268b668f4814694e6d325ed396025f8cc05a0410aa78b7773bc9243e9868f15a",
+    "tests/test_geometry.py": "e9dba1f3dd68b70752a7931c9fd05884a59549c65530e8d136f16eddb6d86078",
+    "tests/test_lags.py": "103f53ade6c24310930c44cdbceffb764a99e7d598f1eb77805156deafc763d3",
+    "tests/test_moments.py": "2839ef6c958d5cbb21897ac5df80f2f90b8bdd33dc669cec95c642730f318c76",
+    "tests/test_refinement.py": "83dff6fd7910f58d88418a469a56d3171bb8c87920adba43344f163e16aa43fa"
+  },
+  "scope": "Unit tests of arithmetic, model handling, adverse examples, CLI, and certificate rejection; not Lean verification."
+}

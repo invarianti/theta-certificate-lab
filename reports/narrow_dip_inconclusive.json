@@ -1,0 +1,57 @@
+{
+  "RH_required": false,
+  "angle_domain": "[0, pi]; reflection covers [pi, 2*pi]",
+  "cells": [
+    {
+      "center_margin_interval": [
+        "101/50",
+        "101/50"
+      ],
+      "left_pi_multiple": "0",
+      "right_pi_multiple": "1",
+      "uniform_lower_bound": "-3374280633326986379039870313681366177351390984203259921743054355192465918014916577/312500000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "conclusion": "The finite cover did not certify all angles and no checked negative symbol witness was found.",
+  "evidence": "outward_integer_arithmetic_with_written_symbol_and_Lipschitz_proof",
+  "finite_part_lipschitz_constant": "204/25",
+  "global_lower_bound": "-3374280633326986379039870313681366177351390984203259921743054355192465918014916577/312500000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "input": {
+    "a": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "51/100"
+    ],
+    "b": [],
+    "delta": [],
+    "epsilon": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "schema": "theta-cert-lags-v1",
+    "tails": {
+      "mode": "zero"
+    }
+  },
+  "input_sha256": "9b05e85ed26448897a89e22289b2ca0c91a2b09cf9ef9c72b1e2041e4d8c5e8e",
+  "leaf_count": 1,
+  "max_cells": 1,
+  "new_Lean_verification": false,
+  "schema": "theta-cert-lag-certificate-v1",
+  "status": "INCONCLUSIVE",
+  "uniform_tail_penalty": "0",
+  "unresolved_cells": 1
+}

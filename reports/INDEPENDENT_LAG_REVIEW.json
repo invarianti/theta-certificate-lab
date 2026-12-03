@@ -1,0 +1,142 @@
+{
+  "schema": "theta-cert-independent-lag-review-v1",
+  "reviewer_role": "Separate source/math-review worker; not the lag module author",
+  "verdict": "ACCEPTED_WITH_DOCUMENTED_SCOPE",
+  "file_sha256": {
+    "src/theta_cert/lags.py": "cdfd062616112dddd2d9f418a86ea4fc63d950903d4f069bbe5e1e011e46b0ab",
+    "src/theta_cert/arithmetic.py": "699cef8b38b9a8a5891dffc42c28dbea2d66e4c1e2769b4bd0cc9890e1d33f46",
+    "tests/test_lags.py": "103f53ade6c24310930c44cdbceffb764a99e7d598f1eb77805156deafc763d3",
+    "docs/LAG_CERTIFICATES.md": "e9094e7347979976937ae3b08981c1518e0b54df654b216399bf248f02ced5fc"
+  },
+  "python_version": "3.12.14",
+  "mathematical_review": [
+    "The finite independent-interval minimum D-|C|-E_even-E_odd is valid at each fixed angle.",
+    "The stated finite-part Lipschitz constant bounds variation in radians; cell widths in pi units are multiplied by an upper enclosure of pi.",
+    "Positive certification requires a contiguous exact-rational cover of [0,pi]; reflection preserves the margin on the other half-circle.",
+    "Omitted actual coefficients are bounded in l1, giving the uniform 2*(T_even+T_odd) penalty; the model includes zero omitted coefficients.",
+    "At theta=pi all half-offset cosine terms vanish exactly.",
+    "The negative witness chooses admitted rational endpoints and has a rigorously negative upper Rayleigh-quotient bound for the gauged 2x2 symbol.",
+    "Trig remainder orders, argument reduction and interval rounding were inspected; no floating-point sign is used for the certificate decision."
+  ],
+  "initial_defect": {
+    "description": "Python equality accepted Boolean/float substitutes for integer cover counts and witness-vector entries.",
+    "severity": "Exact-schema/custody defect; no false mathematical PSD conclusion was demonstrated.",
+    "resolution": "Author added exact int type checks and regression tests; independent mutation controls now reject all substitutions."
+  },
+  "executed_controls": {
+    "module_unittests": 26,
+    "unittest_result": "PASS",
+    "independent_exact_endpoint_comparisons": 80,
+    "endpoint_result": "PASS",
+    "independent_rejection_controls": [
+      {
+        "check": "count type leaf_count True",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "count type leaf_count 1.0",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "count type unresolved_cells False",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "count type unresolved_cells 0.0",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "witness type True",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "witness type 1.0",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "scope new_Lean_verification",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "scope RH_required",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "scope evidence",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "scope angle_domain",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "missing middle cover cell",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "overlapping cover cell",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "truncated cover",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "inflated lower bound",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "missing tail penalty",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "witness alteration a",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "witness alteration b",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "witness alteration vector",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "witness alteration angle_pi_multiple",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "witness alteration unmodeled_coefficients",
+        "result": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "check": "missing tail assumption",
+        "result": "REJECTED_AS_REQUIRED"
+      }
+    ],
+    "hidden_negative_dip": {
+      "input": "a0=1, a8=51/100, all other coefficients and radii zero",
+      "one_cell_status": "INCONCLUSIVE",
+      "sixteen_cell_status": "NEGATIVE_WITNESS",
+      "negative_angle_pi_multiple": "1/8",
+      "purpose": "Three positive initial samples do not earn all-angle PASS; subdivision finds an interior negative angle."
+    }
+  },
+  "limitations": [
+    "Written Fourier/Toeplitz and Lipschitz arguments plus Python integer-arithmetic checking; not Lean kernel verification.",
+    "Input hashes identify the embedded model and do not authenticate measurements.",
+    "The negative witness is a symbol witness, not an explicit finite train.",
+    "This is a focused code/math review, not a general security audit or proof of absence of all implementation defects."
+  ],
+  "Lean_execution": false,
+  "campaign_closure_credit": 0,
+  "typographic_amendment": {
+    "file": "docs/LAG_CERTIFICATES.md",
+    "previous_sha256": "b82dd5e4149dd49bdc0ecadf46db5dad60177ccca749925330e23f4f57c027a6",
+    "current_sha256": "e9094e7347979976937ae3b08981c1518e0b54df654b216399bf248f02ced5fc",
+    "check": "Reversing only the dollar display/inline delimiters reproduces the exact previously reviewed byte hash. All source, dependency and test bindings remain unchanged.",
+    "display_delimiter_pairs": 6,
+    "inline_delimiter_pairs": 0,
+    "native_tests_repeated": false
+  }
+}

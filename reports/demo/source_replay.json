@@ -1,0 +1,22 @@
+{
+  "Lean_verified": false,
+  "RH_used_for_moment_computation": false,
+  "cells": 8192,
+  "central_lower_expression_interval": [
+    "4510002242829089424504094322531740382926299154696003732757026734848931586745301e-80",
+    "4531363132254402567881187567822177819160959102861940047647807419381572481042482e-80"
+  ],
+  "conditional_floor_pass": true,
+  "interpretation": "The complete source mesh and tails were recomputed with outward integer arithmetic; the analytic premises remain written mathematical inputs.",
+  "moment_algebra_consistent": true,
+  "reference_arithmetic_source_hash_matched": true,
+  "required_written_premises": [
+    "exact source and Fourier normalization F=2Xi",
+    "K even, positive and decreasing on [0,infinity)",
+    "K(t)<2exp(-8t^2)",
+    "m0 Fourier representation and exact source-moment identities"
+  ],
+  "schema": "theta-cert-moment-verification-v1",
+  "source_recomputed": true,
+  "status": "CERTIFIED"
+}

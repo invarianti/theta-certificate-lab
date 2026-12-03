@@ -1,0 +1,9 @@
+{
+  "schema": "theta-cert-lags-v1",
+  "description": "The omitted even and odd sequences have separately declared absolute-sum budgets.",
+  "a": ["1", "1/10"],
+  "b": ["1/10"],
+  "epsilon": ["1/100", "1/100"],
+  "delta": ["1/100"],
+  "tails": {"mode": "l1_bounds", "even": "1/20", "odd": "1/20"}
+}

@@ -1,0 +1,212 @@
+{
+  "schema": "theta-cert-independent-cli-package-review-v1",
+  "reviewer": "theta_geometry_refinement agent; not author of CLI, package configuration, or README",
+  "verdict": "ACCEPTED_FOR_PREPARED_RELEASE_AT_STATED_SCOPE",
+  "source_bindings": {
+    "src/theta_cert/cli.py": "d61077b7c9089f713b2c583e90578e33f9d1982f4f419955c5e3dddf77339c10",
+    "pyproject.toml": "9beb9401cd4669fbca4fa27b289fda8bef875581d599f9032aef85fa84e7cc81",
+    "MANIFEST.in": "1f55b5febae4e1fcbba1dac7c148cdf0e0a975da12993db443054c5a2422db78",
+    ".github/workflows/ci.yml": "ce193dfbaf0901e41c6d8936cce15b419707b1a80d4c917a7dfefd2090c5891a",
+    ".gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+    "README.md": "3d284d9a65c96bddf9c9bea3c12ef7e66f595441941b267ce28a36c176d77769",
+    "NOTICE": "b537f6294e9126540ff225bae724230adb60f331da417c01ebd2ec14093eed5e",
+    "LICENSE": "8307905303a66d97ea9776cfb0255a749f12c67dbda48a5f17736e3f99bd3229",
+    "tests/test_cli_review.py": "268b668f4814694e6d325ed396025f8cc05a0410aa78b7773bc9243e9868f15a"
+  },
+  "final_wheel": {
+    "path": "dist/theta_certificate_lab-0.1.0-py3-none-any.whl",
+    "sha256": "0c6e3b8b528be59d3abb89d726181f210e75e873078cbd05270f9d2ed0bbc4de",
+    "bytes": 37142,
+    "members": 24,
+    "record_payload_hashes_verified": 23,
+    "crc_check": "PASS",
+    "declared_runtime_dependencies": [],
+    "requires_python": ">=3.10"
+  },
+  "earlier_functionally_tested_wheel": {
+    "sha256": "da2a1f504139c85b95f3943c841d72c34634a83956a684e723535f858118a4b6",
+    "bytes": 37138,
+    "runtime_member_count": 17,
+    "unchanged_runtime_payloads_in_final_wheel": true,
+    "comparison_basis": "exact bytes of the installed package used for the actual demo, retained until comparison",
+    "installed_runtime_hashes": {
+      "theta_cert/__init__.py": "eb9b88ada713c8cf6d6b101af5c6a325997b927ab2537a16c78f481995e5afa4",
+      "theta_cert/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "theta_cert/arithmetic.py": "699cef8b38b9a8a5891dffc42c28dbea2d66e4c1e2769b4bd0cc9890e1d33f46",
+      "theta_cert/cli.py": "d61077b7c9089f713b2c583e90578e33f9d1982f4f419955c5e3dddf77339c10",
+      "theta_cert/geometry.py": "33f145550f2c1a8a5b6c37ee21d3e36c2e690a2857e186e3624cbb55323feaa9",
+      "theta_cert/lags.py": "cdfd062616112dddd2d9f418a86ea4fc63d950903d4f069bbe5e1e011e46b0ab",
+      "theta_cert/moments.py": "d07e10e338b480250adcf256601fe3fbe28948242406ca27f0f58eeac6806a23",
+      "theta_cert/refinement.py": "16bfa7524d1d99aa8f111df7ab981ae9ff55a780842bbabaea3c53c54b8bbf49",
+      "theta_cert/data/__init__.py": "b66fe1ad409fdf1530107cb6ca790c57adb11e28ea50630648c75fe6c43e5997",
+      "theta_cert/data/examples/lag_negative.json": "831bdb9de46f8b5ad5ea66f027c769fb1412d73830dd140bade566eeb6033aea",
+      "theta_cert/data/examples/lag_positive.json": "dd6a4beb11566bd92f225de762a8d906456741b61117b565f797d58c4163e2d8",
+      "theta_cert/data/examples/lag_with_tails.json": "6e624c1f3589e5f1060e0870bf5aad42fe59953274255f4f6564f381a063582c",
+      "theta_cert/data/reference/__init__.py": "b66fe1ad409fdf1530107cb6ca790c57adb11e28ea50630648c75fe6c43e5997",
+      "theta_cert/data/reference/certify_source_moments.py": "d6f077022a56dd5c16ec55a59c1cb444afbddfcf1978c3d38f6a7b3c55fb5c48",
+      "theta_cert/data/reference/provenance.json": "156ddd38b38d5ffbab5600b7377b2479009a92f47ab804bbf11d8aecce01e12e",
+      "theta_cert/data/reference/source_moments_certificate.json": "72ccaa74fa67b9fcacc2b7ecbc62456a4ea18556021df4bb6b6b50afb21db701",
+      "theta_cert/data/reference/source_moments_refined_certificate.json": "c63724fe3ff9acc111203bc04e335161887785edf98f593f47a57c5e3cae052b"
+    },
+    "metadata_header_unchanged": true,
+    "old_metadata_sha256": "943bf3736a0ac346bbb3db8b284da7ee85e515199be699a040e7ab29b3678bf2",
+    "old_archive_preserved": false
+  },
+  "installation": {
+    "isolated_venv": true,
+    "outside_source_tree": true,
+    "PYTHONPATH_removed": true,
+    "pip_flags": [
+      "--no-deps",
+      "--no-index"
+    ],
+    "earlier_install_exit": 0,
+    "final_reinstall_exit": 0,
+    "final_console_entrypoint_exit": 0,
+    "final_malformed_argument_exit": 1,
+    "host_python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]"
+  },
+  "actual_demo": {
+    "wheel_sha256_at_execution": "da2a1f504139c85b95f3943c841d72c34634a83956a684e723535f858118a4b6",
+    "exit_code": 0,
+    "elapsed_seconds": 10.059028,
+    "output_files": {
+      "reports/demo/README.md": "14cece5a462da18e6c7658204974d26811482f059f7bd62e50ec8f2a6c921634",
+      "reports/demo/alias_error.json": "14b56bef514eb8617b3cfcf7137290b7d0b7cce11e812b9bbdb56b624b9ee7e0",
+      "reports/demo/geometry_two_sites.json": "9364abf4071430a5ba2f617d2d49e2aa512025dfc3cc573de1f7e2e92e2cf7e8",
+      "reports/demo/lag_negative.json": "7792274cc485dcbfaf11e18527a232bf6dbab0e0e6fbe29b85e577bf878bcc05",
+      "reports/demo/lag_negative_verification.json": "e7ad6c2d938dfd88f17b8fb056ab3f883a11eed761eac99a2af5e5f271ee52c1",
+      "reports/demo/lag_positive.json": "9187ddbc6f9cf9043aab1534e5d4670205c9c5c59b12919b80d6e576e1097485",
+      "reports/demo/lag_positive_verification.json": "068e1e05c46fafb0de5401e543245966942c329d224c0d4389678557b5255ed9",
+      "reports/demo/lag_with_tails.json": "95fa7bba11fcc05f9a140a54d9d007ce71f2a09dec4c064aae6605d5ebcb1e0e",
+      "reports/demo/lag_with_tails_verification.json": "068e1e05c46fafb0de5401e543245966942c329d224c0d4389678557b5255ed9",
+      "reports/demo/refinement_paper_example.json": "c8fb25756102fb21224fc650b1cfa71eabdc249613c0928f67e36617e1548e85",
+      "reports/demo/source_moments_8192.json": "51e2fc059d28c86a946acc72eada9bb17283bb1a593ab2e67d6800d36f93ec99",
+      "reports/demo/source_replay.json": "9e3302027ef251d0eeb807e9e0ae3fe5349de9fc66dc8b9c8953dd5e3ddaddf5"
+    },
+    "final_wheel_transfer_basis": "all runtime modules and resource bytes are unchanged",
+    "full_source_replay_repeated_after_metadata_change": false
+  },
+  "cli_tests": {
+    "file": "tests/test_cli_review.py",
+    "test_methods_passed": 11,
+    "command": "PYTHONPATH=src python3 -m unittest discover -s tests -p test_cli_review.py -v",
+    "exit_code": 0
+  },
+  "review_findings": [
+    "Signed rational site inputs have a documented comma-separated CLI route; ordinary space-separated positive lists still work.",
+    "Malformed flags/types, domain errors and certificate mismatches produce JSON INVALID and exit 1.",
+    "Strict report comparison rejects JSON boolean/integer/float aliases; duplicate keys and nonfinite JSON constants are rejected.",
+    "Generation INCONCLUSIVE exits 2 and lag negative witnesses exit 3. Verification exits 0 when the recorded outcome is correctly verified, while preserving INCONCLUSIVE/NEGATIVE_WITNESS explicitly; exit 0 is not a positivity claim.",
+    "Algebra-only source checks require an explicit flag and retain CONSISTENCY_ONLY, source_recomputed=false and Lean_verified=false.",
+    "Analytic-premise removal and verification-receipt substitution are rejected.",
+    "All demo resources, byte-pinned legacy source/certificates, CLI entry point and license notices are included in the wheel.",
+    "README inline/block math delimiters match documented GitHub Markdown; local documentation links resolve.",
+    "Git attributes force LF and preserve hashes across checkout newline conventions.",
+    "Runtime imports are Python standard library only; isolated no-dependencies installation and actual installed-package demo succeeded.",
+    "GitHub CI is prepared with read-only permissions and no retained checkout credentials; remote workflow execution is not claimed."
+  ],
+  "local_document_links_checked": [
+    {
+      "document": "README.md",
+      "target": "docs/VERIFICATION_SCOPE.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/MOMENT_CERTIFICATE.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/LAG_CERTIFICATES.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/GEOMETRY_AND_REFINEMENT.md"
+    },
+    {
+      "document": "README.md",
+      "target": "reports/moment-reproduction.json"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/VERIFICATION_SCOPE.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/ARITHMETIC.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/RELEASING.md"
+    },
+    {
+      "document": "README.md",
+      "target": "LICENSE"
+    },
+    {
+      "document": "README.md",
+      "target": "NOTICE"
+    },
+    {
+      "document": "README.md",
+      "target": "CITATION.cff"
+    },
+    {
+      "document": "reports/demo/README.md",
+      "target": "source_moments_8192.json"
+    },
+    {
+      "document": "reports/demo/README.md",
+      "target": "source_replay.json"
+    },
+    {
+      "document": "reports/demo/README.md",
+      "target": "geometry_two_sites.json"
+    },
+    {
+      "document": "reports/demo/README.md",
+      "target": "refinement_paper_example.json"
+    },
+    {
+      "document": "reports/demo/README.md",
+      "target": "alias_error.json"
+    },
+    {
+      "document": "reports/demo/README.md",
+      "target": "lag_positive.json"
+    },
+    {
+      "document": "reports/demo/README.md",
+      "target": "lag_positive_verification.json"
+    },
+    {
+      "document": "reports/demo/README.md",
+      "target": "lag_negative.json"
+    },
+    {
+      "document": "reports/demo/README.md",
+      "target": "lag_negative_verification.json"
+    },
+    {
+      "document": "reports/demo/README.md",
+      "target": "lag_with_tails.json"
+    },
+    {
+      "document": "reports/demo/README.md",
+      "target": "lag_with_tails_verification.json"
+    }
+  ],
+  "primary_documentation_consulted": [
+    "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions",
+    "https://github.com/actions/checkout",
+    "https://github.com/actions/setup-python"
+  ],
+  "limits": [
+    "Python runtime arithmetic review is not Lean kernel verification.",
+    "The final wheel contains a README-only metadata revision relative to the fully demonstrated wheel; unchanged runtime hashes are checked and final wheel installation/entry point were actually rerun.",
+    "This receipt does not assert that GitHub publication, remote CI, or additional Python-version runs have occurred.",
+    "No campaign ledger admission or physical calibration is asserted."
+  ],
+  "new_Lean_runs": 0,
+  "parent_campaign_credit": 0
+}

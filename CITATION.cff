@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Cite this software and the mathematical source used by your calculation."
+type: software
+title: "Theta Certificate Lab"
+version: "0.1.0"
+repository-code: "https://github.com/invarianti/theta-certificate-lab"
+license: MIT
+authors:
+  - family-names: Isgandarov
+    given-names: Khalig
+    affiliation: Invarianti
+    email: khalig@invarianti.org
+abstract: >-
+  Reproducible exact arithmetic for a theta-source moment bound,
+  observation geometry, independent lag uncertainty, and lattice refinement.
+  Python arithmetic certificates retain their analytic premises; this version
+  does not claim a new Lean verification of the HB theorems.
+references:
+  - type: report
+    title: "Positive Hermite–Biehler Gap Densities and Spectral-Tilt Representations for the Riemann Xi-Function"
+    authors:
+      - family-names: Isgandarov
+        given-names: Khalig
+    year: 2026
+    version: "9.0 / D2"
+    date-published: "2026-11-22"
+    notes: "Paper ID RH-SPECTRAL-TILT-03-R9-D2; no journal acceptance or DOI asserted."

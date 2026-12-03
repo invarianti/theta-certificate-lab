@@ -1,0 +1,9 @@
+{
+  "schema": "theta-cert-lags-v1",
+  "description": "The center is positive, but an admitted half-step coefficient makes the symbol negative at angle zero.",
+  "a": ["1"],
+  "b": ["2/5"],
+  "epsilon": ["0"],
+  "delta": ["1/5"],
+  "tails": {"mode": "zero"}
+}

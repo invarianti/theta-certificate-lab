@@ -1,0 +1,9 @@
+{
+  "schema": "theta-cert-lags-v1",
+  "description": "A strictly positive interval family with explicit zero omitted lags.",
+  "a": ["1", "1/10"],
+  "b": ["1/10"],
+  "epsilon": ["1/100", "1/100"],
+  "delta": ["1/100"],
+  "tails": {"mode": "zero"}
+}

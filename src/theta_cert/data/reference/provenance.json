@@ -1,0 +1,15 @@
+{
+  "source_title": "Positive Hermite–Biehler Gap Densities and Spectral-Tilt Representations for the Riemann Xi-Function",
+  "author": "Khalig Isgandarov",
+  "paper_id": "RH-SPECTRAL-TILT-03-R9-D2",
+  "version": "9.0 / D2",
+  "date": "2026-11-22",
+  "source_archive_sha256": "887840d90d124e790b92d68b0ce2d7762754fe3e37d624b8cea1926a430456e6",
+  "original_archive_copyright_notice": "Copyright 2026 Khalig Isgandarov. No additional reuse license is assigned here.",
+  "scope": "Only the original certificate generator and its two small arithmetic records are reproduced. The complete article and other project artifacts are not included. See the repository license for this new distribution.",
+  "files": {
+    "certify_source_moments.py": "d6f077022a56dd5c16ec55a59c1cb444afbddfcf1978c3d38f6a7b3c55fb5c48",
+    "source_moments_certificate.json": "72ccaa74fa67b9fcacc2b7ecbc62456a4ea18556021df4bb6b6b50afb21db701",
+    "source_moments_refined_certificate.json": "c63724fe3ff9acc111203bc04e335161887785edf98f593f47a57c5e3cae052b"
+  }
+}

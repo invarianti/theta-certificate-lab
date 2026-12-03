@@ -1,0 +1,64 @@
+name: Arithmetic certificates
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12', '3.13']
+    runs-on: ubuntu-latest
+    env:
+      SOURCE_DATE_EPOCH: '1609459200'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Verify tracked source and build the distribution
+        run: |
+          python - <<'PY'
+          import hashlib, json, subprocess
+          from pathlib import Path
+          manifest = Path('MANIFEST_SHA256.json')
+          files = json.loads(manifest.read_text())['files']
+          tracked = set(subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0')[:-1])
+          assert tracked == set(files) | {manifest.name}
+          for name, expected in files.items():
+              data = Path(name).read_bytes()
+              assert expected == {'sha256': hashlib.sha256(data).hexdigest(), 'bytes': len(data)}, name
+          PY
+          python -m pip install setuptools==75.8.2 wheel==0.45.1
+          python -m pip wheel --no-index --no-build-isolation --no-deps --wheel-dir "$RUNNER_TEMP/verified" .
+      - name: Test the exact wheel and replay its bundled reference
+        working-directory: ${{ runner.temp }}
+        run: |
+          unset PYTHONPATH
+          python -m venv consumer
+          consumer/bin/python -m pip install --no-index --no-deps verified/theta_certificate_lab-0.1.0-py3-none-any.whl
+          consumer/bin/python -I -c 'from pathlib import Path; import sys, theta_cert; assert Path(theta_cert.__file__).resolve().is_relative_to(Path(sys.prefix).resolve())'
+          consumer/bin/python -I -m unittest discover -s "$GITHUB_WORKSPACE/tests" -v
+          consumer/bin/theta-cert about
+          consumer/bin/theta-cert reference --cells 8192 --output reference.json
+          consumer/bin/theta-cert verify reference.json --output verified/replay.json
+          consumer/bin/python -I - <<'PY'
+          import json, os
+          from pathlib import Path
+          root = Path(os.environ['GITHUB_WORKSPACE'])
+          def read(path):
+              return json.loads(Path(path).read_bytes())
+          assert read('reference.json') == read(root / 'src/theta_cert/data/reference/source_moments_certificate.json')
+          assert read('verified/replay.json') == read(root / 'reports/demo/source_replay.json')
+          PY
+          cd verified
+          sha256sum *.whl replay.json > SHA256SUMS
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: wheel-and-replay-${{ matrix.python }}
+          path: ${{ runner.temp }}/verified/
+          if-no-files-found: error
