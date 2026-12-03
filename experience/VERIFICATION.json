@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "521318fb5ba136140c5456e4f8cfda1499be5c880bf65db25c1f34f122a00c2b",
+  "htmlSha256": "afb92546e1baf540effd21e976ad757db87aec1c49800ff4ef8a8c0f00943d1d",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "bb80359d4b0207b53396128fb9b0699de2fa8e5444609c19c6e370b742b76cf5",
+  "invariantiHtmlSha256": "c0a40bce47c5cb49a81fd9623f6af277711c2229662e37a161e76b565417a524",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -46,5 +46,7 @@
     "live": "governed blue / white",
     "certified": "positive green / white",
     "attention": "yellow / black"
-  }
+  },
+  "localFrontendTypecheck": "PASS",
+  "localFrontendBuild": "PASS; 18.36s"
 }
