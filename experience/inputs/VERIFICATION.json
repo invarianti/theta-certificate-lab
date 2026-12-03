@@ -1,0 +1,126 @@
+{
+  "schema": "theta-certificate-lab-private-release-verification-v1",
+  "version": "0.1.0",
+  "releaseDate": "2026-12-03",
+  "repository": "https://github.com/invarianti/theta-certificate-lab",
+  "visibility": "PRIVATE",
+  "commit": "4d345e245b3f711d4eed389f7a37a0bdedbfcb6d",
+  "tree": "5fbca1868484a6fd1b716bc04ef9f6db7db1d4c6",
+  "trackedFilesComparedInCommitDownloadAndReleaseSourceZip": 67,
+  "sourcePackage": {
+    "name": "Theta_Certificate_Lab_v0.1.0.zip",
+    "sha256": "9b4aceadf5334f4bfc7f4bc89b3888ed65269c86662bf325b4d6536cb8915546",
+    "size": 97113,
+    "manifestPayloadsMatched": 66
+  },
+  "manifest": {
+    "bytes": 10120,
+    "sha256": "0f5d7b68185cd33f7e01f5a37a077db3fefd22aadb37c94f169b728867afddeb"
+  },
+  "releaseNotes": {
+    "bytes": 1296,
+    "sha256": "6c6bde3c9d80bcfbb8f4737c20973a4f1dcc08e373d42c39885650b15cd46024"
+  },
+  "assets": {
+    "theta-certificate-lab-0.1.0-source.zip": {
+      "bytes": 102583,
+      "sha256": "42899c603aedbb4b1c07a75c4f7ed2730537e367e186d8a945991ccc3017ffa5"
+    },
+    "theta_certificate_lab-0.1.0-py3-none-any.whl": {
+      "bytes": 37144,
+      "sha256": "01905fa514437c102cde565f4d81cd6950d840866be9ab4764eff3f618857c61"
+    }
+  },
+  "local": {
+    "wheelRebuilt": true,
+    "matchesQualifiedCandidateWheel": true,
+    "candidateCommit": "7e53d810b46613367867ec828600f4cc1073ef88",
+    "candidateReceipt": {
+      "bytes": 4512,
+      "sha256": "a350af0336d1ad0565523c83717e03846490996aef7bba73f0e4e4dd69dc0685"
+    },
+    "unchangedWheelEvidenceReused": {
+      "python": "3.12.7",
+      "build": {
+        "setuptools": "75.8.2",
+        "wheel": "0.45.1",
+        "SOURCE_DATE_EPOCH": 1609459200
+      },
+      "wheelMembers": 24,
+      "hashedRecordMembersVerified": 23,
+      "runtimeFilesMatched": 17,
+      "outsideCheckoutWheelInstall": true,
+      "installedEntrypoint": "theta-cert",
+      "testsPassed": 74,
+      "referenceCells": 8192,
+      "fullReplayComparedTo": "reports/demo/source_replay.json",
+      "replay": {
+        "bytes": 943,
+        "sha256": "9e3302027ef251d0eeb807e9e0ae3fe5349de9fc66dc8b9c8953dd5e3ddaddf5"
+      },
+      "result": {
+        "Lean_verified": false,
+        "RH_used_for_moment_computation": false,
+        "cells": 8192,
+        "central_lower_expression_interval": [
+          "4510002242829089424504094322531740382926299154696003732757026734848931586745301e-80",
+          "4531363132254402567881187567822177819160959102861940047647807419381572481042482e-80"
+        ],
+        "conditional_floor_pass": true,
+        "interpretation": "The complete source mesh and tails were recomputed with outward integer arithmetic; the analytic premises remain written mathematical inputs.",
+        "moment_algebra_consistent": true,
+        "reference_arithmetic_source_hash_matched": true,
+        "required_written_premises": [
+          "exact source and Fourier normalization F=2Xi",
+          "K even, positive and decreasing on [0,infinity)",
+          "K(t)<2exp(-8t^2)",
+          "m0 Fourier representation and exact source-moment identities"
+        ],
+        "schema": "theta-cert-moment-verification-v1",
+        "source_recomputed": true,
+        "status": "CERTIFIED"
+      }
+    }
+  },
+  "githubActions": {
+    "run": "https://github.com/invarianti/theta-certificate-lab/actions/runs/47147637692",
+    "jobs": [
+      {
+        "python": "3.10.22",
+        "job": "https://github.com/invarianti/theta-certificate-lab/actions/runs/47147637692/job/144399971986",
+        "testsPassed": 74,
+        "installedEntrypoint": "theta-cert",
+        "fullReferenceReplayCells": 8192,
+        "status": "CERTIFIED"
+      },
+      {
+        "python": "3.12.16",
+        "job": "https://github.com/invarianti/theta-certificate-lab/actions/runs/47147637692/job/144399971130",
+        "testsPassed": 74,
+        "installedEntrypoint": "theta-cert",
+        "fullReferenceReplayCells": 8192,
+        "status": "CERTIFIED"
+      },
+      {
+        "python": "3.13.18",
+        "job": "https://github.com/invarianti/theta-certificate-lab/actions/runs/47147637692/job/144399971835",
+        "testsPassed": 74,
+        "installedEntrypoint": "theta-cert",
+        "fullReferenceReplayCells": 8192,
+        "status": "CERTIFIED"
+      }
+    ],
+    "allThreeDownloadedWheelsAndReplaysMatchedLocalBytes": true,
+    "replay": {
+      "bytes": 943,
+      "sha256": "9e3302027ef251d0eeb807e9e0ae3fe5349de9fc66dc8b9c8953dd5e3ddaddf5"
+    }
+  },
+  "scope": "Exact arithmetic under the four premises in the replay result. The all-tilt theta/Gram transfer retains its separate RH and analytic dependencies. Negative symbol witnesses and inconclusive outcomes retain their stated interpretation.",
+  "historicalEvidence": {
+    "disposition": "REUSED_UNCHANGED_BYTE_EVIDENCE",
+    "records": "reports/",
+    "largerReferenceCells": 16384,
+    "largerReferenceFreshlyReplayedForThisCandidate": false
+  }
+}

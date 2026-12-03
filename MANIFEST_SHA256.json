@@ -5,8 +5,8 @@
       "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
     },
     ".github/workflows/ci.yml": {
-      "bytes": 2959,
-      "sha256": "6795e4431c1a0211d47639c80625a413ec14ecf780b7c8f4df69ab983c4966b8"
+      "bytes": 3054,
+      "sha256": "3bcabb9785145333a30697293c2c699d268a76445401f99baef31ca1d0547f83"
     },
     ".gitignore": {
       "bytes": 108,
@@ -75,6 +75,66 @@
     "examples/lag_with_tails.json": {
       "bytes": 298,
       "sha256": "6e624c1f3589e5f1060e0870bf5aad42fe59953274255f4f6564f381a063582c"
+    },
+    "experience/.gitignore": {
+      "bytes": 140,
+      "sha256": "eca9786753d227178e496fb2eba41f15616d8e984ce53f88909e4a6d874da583"
+    },
+    "experience/README.md": {
+      "bytes": 855,
+      "sha256": "916e908220d150fb3c32874ebc567cbea8856fd57f835c372f7b4af64223d7e0"
+    },
+    "experience/THETA_THUMBNAIL_R2.png": {
+      "bytes": 1894272,
+      "sha256": "19dcfa0ed4a3ab53d388d818f133a6ec0a2611e16f29ceea4441e1381a1b2542"
+    },
+    "experience/VERIFICATION.json": {
+      "bytes": 1555,
+      "sha256": "6d18ba296f90c57ab11b621fb0d860745c266069956dcb9f3b3adf0368db0081"
+    },
+    "experience/VIDEO_PLAN.md": {
+      "bytes": 17191,
+      "sha256": "2bee6f0b5e800684b7eaba2dba20571c93af2f0a6f3c6b4e78ee0b1183bd5618"
+    },
+    "experience/build.py": {
+      "bytes": 5602,
+      "sha256": "f0185fd4720852270b9d00f1228deec3adc00ec146de42f5f380fb6c23a35aa2"
+    },
+    "experience/capability-icons.json": {
+      "bytes": 682,
+      "sha256": "289465397cef26283b219e1c05c1d32edee9dfbaaca4f90a1fa4600b38138cf8"
+    },
+    "experience/deployment-config.json": {
+      "bytes": 628,
+      "sha256": "cab5e36fe8aaa89426fb06ef955357b35f6728c21af1afa9832bb6fd2e2cd8b5"
+    },
+    "experience/huggingface-space/README.md": {
+      "bytes": 2573,
+      "sha256": "53ac69c5c615ed1c0d89fc441d6d1f6a021e4ca1629c92bd19ddba313c5cf56f"
+    },
+    "experience/index.source.html": {
+      "bytes": 63096,
+      "sha256": "5cf324dd798b5ee66fe16f1be70138234a0a545d7fcc7f7f68478f802a0af114"
+    },
+    "experience/inputs/SHA256SUMS": {
+      "bytes": 300,
+      "sha256": "fc63fc569c5c4b3093a0f985e8dd1afe4bcb0e6bc753176e8e836deb780bc0e4"
+    },
+    "experience/inputs/VERIFICATION.json": {
+      "bytes": 4899,
+      "sha256": "ae190b22185afd4ab56dbe5d3f693bc7bc6006bbd007c3877236813746792f6d"
+    },
+    "experience/inputs/theta-certificate-lab-0.1.0-source.zip": {
+      "bytes": 102583,
+      "sha256": "42899c603aedbb4b1c07a75c4f7ed2730537e367e186d8a945991ccc3017ffa5"
+    },
+    "experience/inputs/theta_certificate_lab-0.1.0-py3-none-any.whl": {
+      "bytes": 37144,
+      "sha256": "01905fa514437c102cde565f4d81cd6950d840866be9ab4764eff3f618857c61"
+    },
+    "experience/landing.source.html": {
+      "bytes": 25448,
+      "sha256": "8131a652bbe764461d45a03f618f5f362bd3c5c247d46aa640c1229daef3c738"
     },
     "pyproject.toml": {
       "bytes": 1020,

@@ -35,6 +35,8 @@ jobs:
           PY
           python -m pip install setuptools==75.8.2 wheel==0.45.1
           python -m pip wheel --no-index --no-build-isolation --no-deps --wheel-dir "$RUNNER_TEMP/verified" .
+      - name: Build the private interactive experience
+        run: python experience/build.py
       - name: Test the exact wheel and replay its bundled reference
         working-directory: ${{ runner.temp }}
         run: |

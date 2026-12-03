@@ -1,0 +1,13 @@
+{
+  "phase": "private-preview",
+  "githubRepositoryUrl": "https://github.com/invarianti/theta-certificate-lab",
+  "githubCandidateCommit": "4d345e245b3f711d4eed389f7a37a0bdedbfcb6d",
+  "githubPublicReleaseUrl": null,
+  "huggingFaceSpaceUrl": null,
+  "invariantiPathProposal": "/labs/theta-certificate-lab",
+  "canonicalUrl": null,
+  "previewDelivery": "bundled HTML opens locally; no network inference",
+  "publicationStatus": "v0.1.0 released privately; experience prepared for private review",
+  "publicReleaseVerified": false,
+  "githubReleaseUrl": "https://github.com/invarianti/theta-certificate-lab/releases/tag/v0.1.0"
+}

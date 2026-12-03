@@ -1,0 +1,44 @@
+{
+  "design": "Owner-selected Theta_Certificate_Lab_Experience.html",
+  "buttonBackground": "rgb(0, 0, 0)",
+  "buttonText": "rgb(255, 255, 255)",
+  "tabsChecked": 5,
+  "keyboardHomeAndArrowNavigation": "PASS",
+  "illustrationMargins": [
+    "1/10",
+    "0",
+    "-1/5"
+  ],
+  "mobileViewportWidth": 390,
+  "documentScrollWidth": 390,
+  "actualBrowserDownloads": {
+    "wheel": {
+      "name": "theta_certificate_lab-0.1.0-py3-none-any.whl",
+      "bytes": 37144,
+      "sha256": "01905fa514437c102cde565f4d81cd6950d840866be9ab4764eff3f618857c61"
+    },
+    "toolkit": {
+      "name": "theta-certificate-lab-0.1.0-source.zip",
+      "bytes": 102583,
+      "sha256": "42899c603aedbb4b1c07a75c4f7ed2730537e367e186d8a945991ccc3017ffa5"
+    },
+    "thumbnail": {
+      "name": "THETA_THUMBNAIL_R2.png",
+      "bytes": 1894272,
+      "sha256": "19dcfa0ed4a3ab53d388d818f133a6ec0a2611e16f29ceea4441e1381a1b2542"
+    },
+    "source": {
+      "name": "source_replay.json",
+      "bytes": 943,
+      "sha256": "9e3302027ef251d0eeb807e9e0ae3fe5349de9fc66dc8b9c8953dd5e3ddaddf5"
+    }
+  },
+  "embeddedAssetsVerified": 29,
+  "savedScienceDataEqual": true,
+  "htmlSha256": "bd19a2ebfd596aa22551d3c24544aab04e95708528a54cbd0b7eeae9d69dee32",
+  "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
+  "nativeScientificDeliveries": 0,
+  "invariantiHtmlSha256": "354e7c7dde2d811e04b9ae6bcc3e17b07f9d7cf967421f429ccb5c27f68d14f6",
+  "standaloneAttributionRetained": true,
+  "invariantiFooterAttributionRemoved": true
+}
