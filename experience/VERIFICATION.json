@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "0908ef98526395a71fd7f8cb7bbc18cbee71d3bf2df10900630bd0260853ddbb",
+  "htmlSha256": "29f486349a44bb3f84377f1613fdd72c5df3d8e9655f58cca946e49c4c79d66d",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "de7cd1b7fc5a0629ac37115861833b70ff1d453a91aadb66f96b8919290337b8",
+  "invariantiHtmlSha256": "dea2c4d43ac38b086402ac05f2885d75832d4423a42cab21c7a7bcd9c7d860cb",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -153,5 +153,14 @@
       "bytes": 102583,
       "sha256": "42899c603aedbb4b1c07a75c4f7ed2730537e367e186d8a945991ccc3017ffa5"
     }
+  },
+  "toolkitBadges": {
+    "icons": [
+      "Python 3.10+",
+      "No extra libraries",
+      "MIT software"
+    ],
+    "matchesVersionBadge": true,
+    "mobile390pxFits": true
   }
 }
