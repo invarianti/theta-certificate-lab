@@ -95,6 +95,10 @@ action_icons = {
     'BOOK': '<path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
     'EXTERNAL': '<path d="M7 7h10v10M7 17 17 7"/>',
     'UP': '<path d="m5 12 7-7 7 7M12 19V5"/>',
+    'TOOLKIT': '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
+    'START': '<polygon points="6 3 20 12 6 21 6 3"/>',
+    'CODE': '<path d="m18 16 4-4-4-4 M6 8l-4 4 4 4 M14.5 4l-5 16"/>',
+    'EVIDENCE': '<path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4M14 2v4a2 2 0 0 0 2 2h4 M3 15 2 2 4-4"/>',
     'RIGHT': '<path d="M5 12h14m-7-7 7 7-7 7"/>',
 }
 for key, paths in action_icons.items():
@@ -110,6 +114,17 @@ html=html.replace('__APP_DATA__',json_for_html(data)).replace('__APP_ASSETS__',j
 invarianti_html, removed = re.subn(r'<div class="footer-name">.*?</div>', '', html, count=1)
 if removed != 1:
     raise ValueError('Expected the standalone footer attribution')
+# In the application, the shared header owns navigation. The direct preview
+# and portable builds keep the original standalone header.
+shell_header = """<script>
+if (window.self !== window.parent) document.documentElement.setAttribute('data-invarianti-shell', '');
+</script>
+<style>
+html[data-invarianti-shell] { scroll-padding-top: 0; }
+html[data-invarianti-shell] .header { display: none; }
+</style>
+"""
+invarianti_html = invarianti_html.replace('</head>', shell_header + '</head>', 1)
 (ROOT/'dist/invarianti-lab.html').write_text(invarianti_html)
 
 (ROOT/'huggingface-space/index.html').write_text(html)

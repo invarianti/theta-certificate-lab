@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "5d235bd881f7e9e106ac7ac81d9ba4bc2fa23dd35ec4f939fdabce60a072ff20",
+  "htmlSha256": "0908ef98526395a71fd7f8cb7bbc18cbee71d3bf2df10900630bd0260853ddbb",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "55015135cb8d3936d5487dba48c3964a5abc1ac278b267031cef3d32bdd5284a",
+  "invariantiHtmlSha256": "de7cd1b7fc5a0629ac37115861833b70ff1d453a91aadb66f96b8919290337b8",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -48,7 +48,7 @@
     "attention": "yellow / black"
   },
   "localFrontendTypecheck": "PASS",
-  "localFrontendBuild": "PASS before icon-only HTML update; subsequent static experience build PASS",
+  "localFrontendBuild": "PASS; 25.28s",
   "icons": {
     "capabilityTabs": 5,
     "copyButtons": 7,
@@ -107,7 +107,7 @@
       1024
     ],
     "actionTargetsPreserved": true,
-    "pillButtonsWithoutIcons": true,
+    "pillButtonsWithoutIcons": "Except header Download toolkit",
     "tabIconsPreserved": 5,
     "pillHoverDecoration": "none"
   },
@@ -141,5 +141,17 @@
     "sharedTrailingChevrons": 6,
     "keyboardToggle": "PASS",
     "mobile390px": "PASS"
+  },
+  "headerNavigation": {
+    "sharedPaperHeaderSlot": true,
+    "embeddedHeaderHidden": true,
+    "desktopSectionIcons": 4,
+    "mobileCircularControl": "44px shared Paper section menu",
+    "mobileSectionChangeAndFragmentReload": "PASS",
+    "standaloneHeader": "Preserved with section icons and header download icon",
+    "actualChromeHeaderDownload": {
+      "bytes": 102583,
+      "sha256": "42899c603aedbb4b1c07a75c4f7ed2730537e367e186d8a945991ccc3017ffa5"
+    }
   }
 }
