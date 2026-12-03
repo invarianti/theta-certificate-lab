@@ -286,15 +286,19 @@ code,pre,.mono { font-family: var(--font-mono); }
   outline-offset: 3px;
 }
 .exact-radius {
-  display: grid;
-  place-items: center;
+  width: 100%;
+  min-width: 0;
+  text-align: center;
   min-height: 36px;
   padding-inline: 12px;
   border: 1px solid var(--ia-black);
   border-radius: 999px;
   background: var(--ia-white);
+  color: var(--ia-black);
   font: 700 14px/1.2 var(--font-mono);
 }
+.exact-radius[aria-invalid="true"] { border-color: #a81332; }
+.radius-error { font-size: 13px; color: #81152e; }
 @media (pointer: coarse) {
   .iaSlider, .iaSlider input[type="range"] { height: 48px; min-height: 48px; }
   .iaSlider input[type="range"] { touch-action: none; }
@@ -304,4 +308,5 @@ code,pre,.mono { font-family: var(--font-mono); }
 .playground { container: theta-illustration / inline-size; }
 @container theta-illustration (inline-size < 400px) {
   .live-result { grid-template-columns: minmax(0, 1fr); }
+  .live-value { inline-size: 100%; }
 }
