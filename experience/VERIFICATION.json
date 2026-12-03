@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 28,
   "savedScienceDataEqual": true,
-  "htmlSha256": "98dd4124421e364b56f706b2fd8c028e80eab924695e2a698e624368fecfefee",
+  "htmlSha256": "074ab85766ce3f688201933fe614f86c77ad1e7f0a2269bb65e5886f179f2336",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "9a1ed852304d8f20780f33d9d142387b9b99ff46a3b734a0ec6361beca6f9e07",
+  "invariantiHtmlSha256": "bc993d2c3994b3867d07d74a6ee7381bf344a7b866afdc5298e3618c50bcad09",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -195,5 +195,12 @@
       "all31SliderHeightsStillConstantAt390px": true,
       "downloadLinkSize": 14
     }
+  },
+  "resultFileLinks": {
+    "tabs": 5,
+    "calibrationVariants": 3,
+    "mobile390pxFits": true,
+    "keyboardFocusUnderline": true,
+    "embeddedBytesPreserved": true
   }
 }
