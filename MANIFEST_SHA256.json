@@ -81,8 +81,8 @@
       "sha256": "eca9786753d227178e496fb2eba41f15616d8e984ce53f88909e4a6d874da583"
     },
     "experience/README.md": {
-      "bytes": 855,
-      "sha256": "916e908220d150fb3c32874ebc567cbea8856fd57f835c372f7b4af64223d7e0"
+      "bytes": 1194,
+      "sha256": "174d1a432ec66e569bb0608dca2032f2abd7384d300e58a783c422a342ebdc22"
     },
     "experience/THETA_THUMBNAIL_R2.png": {
       "bytes": 1894272,
@@ -97,24 +97,24 @@
       "sha256": "2bee6f0b5e800684b7eaba2dba20571c93af2f0a6f3c6b4e78ee0b1183bd5618"
     },
     "experience/build.py": {
-      "bytes": 8428,
-      "sha256": "9a02d458380f3a5b471a84754d2697aaf0d1401c98a6aa216e5bbbe9854a4584"
+      "bytes": 10140,
+      "sha256": "269bd219cbd6f5536d06148551c1b12fb100523c4b0f9fd4a0d300b93811e07d"
     },
     "experience/capability-icons.json": {
       "bytes": 682,
       "sha256": "289465397cef26283b219e1c05c1d32edee9dfbaaca4f90a1fa4600b38138cf8"
     },
     "experience/deployment-config.json": {
-      "bytes": 628,
-      "sha256": "cab5e36fe8aaa89426fb06ef955357b35f6728c21af1afa9832bb6fd2e2cd8b5"
+      "bytes": 905,
+      "sha256": "c064790d8388dfb8d45e70c7e97b20d2e88e3fc787e8e082f0c2a24c9d231e56"
     },
     "experience/huggingface-space/README.md": {
-      "bytes": 1329,
-      "sha256": "420a4b2ca85bbadd1cf892dae759ddccf137cb6e698edc753793605d9887a91d"
+      "bytes": 890,
+      "sha256": "9fab137ad15dc5318e3fb984cf66ff97de0b3500ce7670238fb5c2fe73cb0cbb"
     },
     "experience/index.source.html": {
-      "bytes": 74960,
-      "sha256": "400098885a70c01217b2e8ad9e0eae2e88f26ae4f4f2a81c2997fe571d8ec56b"
+      "bytes": 74928,
+      "sha256": "ac52d1cdcdcd1d0f4f919e558ca4852cc6632980c0cd67fca2966ce793d28a9e"
     },
     "experience/inputs/SHA256SUMS": {
       "bytes": 300,
@@ -133,8 +133,8 @@
       "sha256": "01905fa514437c102cde565f4d81cd6950d840866be9ab4764eff3f618857c61"
     },
     "experience/landing.source.html": {
-      "bytes": 25448,
-      "sha256": "8131a652bbe764461d45a03f618f5f362bd3c5c247d46aa640c1229daef3c738"
+      "bytes": 25311,
+      "sha256": "e5084c4ea6e01e35282c86917962886166e51933e0c357b0e54754dd3ea0cec6"
     },
     "experience/typography.css": {
       "bytes": 10213,
