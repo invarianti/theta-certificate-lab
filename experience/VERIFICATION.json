@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "e80983dc65cd26e5e4758f126fd3c6ba6a9768aa4189aad8bfe94d7a9361125d",
+  "htmlSha256": "3ff6578b012e04edd076caf66a051d941c4ca5a041ef6b90a2739c8e7742b94b",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "c109cfacd843dec8e54e70f1e87f85c36d960fde179d5a548786ebc48642944b",
+  "invariantiHtmlSha256": "c7563924f1bb51a60fe7c25e97479635ffb0dcf48f8189f82ad328c386259a2e",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -95,5 +95,17 @@
       "Study integration and saved results",
       "8,192-cell replay acceptance scope"
     ]
+  },
+  "linkActions": {
+    "renderedActionsChecked": 34,
+    "allFiveResultTabs": true,
+    "underlineOnHoverAndKeyboardFocus": true,
+    "viewportWidths": [
+      390,
+      600,
+      800,
+      1024
+    ],
+    "actionTargetsPreserved": true
   }
 }

@@ -89,6 +89,22 @@ icons=json.loads((ROOT/'capability-icons.json').read_text())
 for key, paths in icons.items():
     icon=f'<svg class="tab-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">{paths}</svg>'
     html=html.replace(f'__ICON_{key.upper()}__',icon)
+# Inline the Lucide glyphs so that standalone pages need no icon font or CDN.
+action_icons = {
+    'DOWNLOAD': '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5m-5 5V3"/>',
+    'BOOK': '<path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
+    'EXTERNAL': '<path d="M7 7h10v10M7 17 17 7"/>',
+    'UP': '<path d="m5 12 7-7 7 7M12 19V5"/>',
+    'RIGHT': '<path d="M5 12h14m-7-7 7 7-7 7"/>',
+    'TERMINAL': '<path d="m4 17 6-6-6-6m8 14h8"/>',
+}
+for key, paths in action_icons.items():
+    icon = (
+        '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+        'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'
+        f'{paths}</svg>'
+    )
+    html = html.replace(f'__ACTION_{key}__', icon)
 html=html.replace('__APP_DATA__',json_for_html(data)).replace('__APP_ASSETS__',json_for_html(assets)).replace('__THUMBNAIL_SRC__',thumbnail_src)
 (ROOT/'Theta_Certificate_Lab_Experience_R2.html').write_text(html)
 (ROOT/'dist/index.html').write_text(html)

@@ -133,17 +133,25 @@ code,pre,.mono { font-family: var(--font-mono); }
 .install-banner .iaInfoBanner__body,
 .implementation-details .iaInfoBanner__body { display: grid; gap: 8px; }
 .install-banner .code-frame { margin: 0; background: var(--ia-white); color: var(--ia-black); }
-.provenance-link {
+.text-link,
+.nav .link-action,
+.footer .link-action,
+.resource-link__label {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  margin-top: 18px;
-  border-bottom: 0;
-  text-align: left;
+  gap: 7px;
 }
-.provenance-link svg { flex: none; }
-.provenance-link:hover span,
-.provenance-link:focus-visible span { text-decoration: underline; text-underline-offset: 0.2em; }
+.text-link { max-width: 100%; text-align: left; }
+.link-action svg { flex: none; }
+.link-action__label { min-width: 0; }
+.link-action:is(:hover, :focus-visible) .link-action__label {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.footer-name a { text-decoration: none; }
+.resource-list .link-action { gap: 10px; }
+.resource-list :is(.resource-link__label, .link-action__label) { font-size: inherit; }
+.provenance-link { margin-top: 18px; }
 
 .dialog {
   width: min(42rem, calc(100% - 32px));
