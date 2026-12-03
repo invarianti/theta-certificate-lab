@@ -89,16 +89,16 @@
       "sha256": "19dcfa0ed4a3ab53d388d818f133a6ec0a2611e16f29ceea4441e1381a1b2542"
     },
     "experience/VERIFICATION.json": {
-      "bytes": 4934,
-      "sha256": "327d486351d343cf9cdd8e65c0c9315abc51cfc50910851e54e5be7ef936540b"
+      "bytes": 5125,
+      "sha256": "9dd4a38288e1dd655a740fcd1de341bf6716de077c7a77e2dee304ae6f9a795d"
     },
     "experience/VIDEO_PLAN.md": {
       "bytes": 17191,
       "sha256": "2bee6f0b5e800684b7eaba2dba20571c93af2f0a6f3c6b4e78ee0b1183bd5618"
     },
     "experience/build.py": {
-      "bytes": 8264,
-      "sha256": "f558863dc568a26d09f4920d49ea0b11148560481eac2f8027b80b660892246d"
+      "bytes": 8180,
+      "sha256": "2df253cfa0a69261c4c6c4e2fc03fe17a2b2dc64b1d23b8101f76bfb644bacb1"
     },
     "experience/capability-icons.json": {
       "bytes": 682,
@@ -109,12 +109,12 @@
       "sha256": "cab5e36fe8aaa89426fb06ef955357b35f6728c21af1afa9832bb6fd2e2cd8b5"
     },
     "experience/huggingface-space/README.md": {
-      "bytes": 1357,
-      "sha256": "401f5ce1c21bac71d1897f766e585d71065f359f12901d4a0800f8885b2be536"
+      "bytes": 1329,
+      "sha256": "420a4b2ca85bbadd1cf892dae759ddccf137cb6e698edc753793605d9887a91d"
     },
     "experience/index.source.html": {
-      "bytes": 71945,
-      "sha256": "7f54bbf4e8c5a54a54fdd89767476689c502e8143067348fba19552caa11f730"
+      "bytes": 71236,
+      "sha256": "8ab3427a3c3c39ac013853d925e1d834cf4cd9b67e860f148f3de0c22f423052"
     },
     "experience/inputs/SHA256SUMS": {
       "bytes": 300,

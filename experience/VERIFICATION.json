@@ -33,12 +33,12 @@
       "sha256": "9e3302027ef251d0eeb807e9e0ae3fe5349de9fc66dc8b9c8953dd5e3ddaddf5"
     }
   },
-  "embeddedAssetsVerified": 29,
+  "embeddedAssetsVerified": 28,
   "savedScienceDataEqual": true,
-  "htmlSha256": "29f486349a44bb3f84377f1613fdd72c5df3d8e9655f58cca946e49c4c79d66d",
+  "htmlSha256": "bf631e2473197dd7932eedb36a7a7d60f6f111ef0967a5bf9e9966dfb17e7c3a",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "dea2c4d43ac38b086402ac05f2885d75832d4423a42cab21c7a7bcd9c7d860cb",
+  "invariantiHtmlSha256": "a366a3f0f99236b04f2fd05e039e28fcdb41d2b34f9f6049cf0ad4beeb08bd29",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -162,5 +162,10 @@
     ],
     "matchesVersionBadge": true,
     "mobile390pxFits": true
+  },
+  "videoPresentation": {
+    "artwork": "Borderless preview artwork",
+    "productionNotes": "Removed from the page and embedded downloads",
+    "playback": "No verified video supplied"
   }
 }

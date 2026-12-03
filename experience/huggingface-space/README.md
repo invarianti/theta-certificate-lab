@@ -23,7 +23,7 @@ at commit `4d345e245b3f711d4eed389f7a37a0bdedbfcb6d`.
 
 The page uses the owner-selected original HTML design, global Invarianti font
 tokens, black action buttons and the shared Verification badge palette.
-The R2 thumbnail retains its artwork and credits. A film plan is included.
+The thumbnail retains its artwork and credits.
 
 Upload this README and index.html as the deployment copy. Record the actual
 Space URL in the source repository's deployment-config.json after verifying

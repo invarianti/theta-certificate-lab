@@ -57,7 +57,6 @@ for key,rel in {
  'manifest':'MANIFEST_SHA256.json'
 }.items():
     assets[key]=asset_bytes(source_bytes(rel),Path(rel).name,'text/plain;charset=utf-8')
-assets['video-plan']=asset(ROOT/'VIDEO_PLAN.md',mime='text/markdown;charset=utf-8')
 assets['thumbnail']=asset(ROOT/'THETA_THUMBNAIL_R2.png',mime='image/png')
 payload={
  'product':'Theta Certificate Lab',
