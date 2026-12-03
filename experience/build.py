@@ -1,9 +1,14 @@
 """Build portable R2 previews. No network, publication or scientific execution.
 Inputs are the verified private v0.1.0 release assets.
 """
+from argparse import ArgumentParser
 from pathlib import Path
 import base64, hashlib, json, re, zipfile
 ROOT = Path(__file__).resolve().parent
+parser = ArgumentParser(description=__doc__)
+parser.add_argument('--huggingface-review-zip', type=Path,
+                    help='Original Theta_Hugging_Face_Static_Space_R2.zip for the private Space')
+args = parser.parse_args()
 for folder in ('dist', 'huggingface-space'):
     (ROOT / folder).mkdir(exist_ok=True)
 def asset_bytes(raw, name, mime='application/json'):
@@ -113,9 +118,9 @@ for key, paths in action_icons.items():
 html=html.replace('__APP_DATA__',json_for_html(data)).replace('__APP_ASSETS__',json_for_html(assets)).replace('__THUMBNAIL_SRC__',thumbnail_src)
 (ROOT/'Theta_Certificate_Lab_Experience_R2.html').write_text(html)
 (ROOT/'dist/index.html').write_text(html)
-invarianti_html, removed = re.subn(r'<div class="footer-name">.*?</div>', '', html, count=1)
+invarianti_html, removed = re.subn(r'<footer class="footer">.*?</footer>', '', html, count=1, flags=re.S)
 if removed != 1:
-    raise ValueError('Expected the standalone footer attribution')
+    raise ValueError('Expected the standalone footer')
 # In the application, the shared header owns navigation. The direct preview
 # and portable builds keep the original standalone header.
 shell_header = """<script>
@@ -129,7 +134,30 @@ html[data-invarianti-shell] .header { display: none; }
 invarianti_html = invarianti_html.replace('</head>', shell_header + '</head>', 1)
 (ROOT/'dist/invarianti-lab.html').write_text(invarianti_html)
 
-(ROOT/'huggingface-space/index.html').write_text(html)
+if args.huggingface_review_zip:
+    archive_bytes = args.huggingface_review_zip.read_bytes()
+    if hashlib.sha256(archive_bytes).hexdigest() != '0902142a04f63f9b24a29b7e24a7534df6dd8da76510f285e1b6db7cb4a37d45':
+        raise ValueError('Expected the original two-file R2 Space archive')
+    with zipfile.ZipFile(args.huggingface_review_zip) as review:
+        original_html = review.read('index.html').decode()
+    block = r'(<script[^>]*id="app-assets"[^>]*>)(.*?)(</script>)'
+    original = json.loads(re.search(block, original_html, re.S)[2])
+    private_assets = {
+        key: original[key]
+        for key in assets
+        if key not in {'release-verification', 'release-checksums'}
+    }
+    for key, value in private_assets.items():
+        if key not in {'toolkit', 'wheel', 'manifest', 'readme', 'provenance'} and value != assets[key]:
+            raise ValueError(f'Unexpected change in retained R2 asset {key}')
+    private_html = re.sub(block, lambda m: m[1] + json_for_html(private_assets) + m[3], html, count=1, flags=re.S)
+    private_html = private_html.replace('v0.1.0 · Private release', 'v0.1.0 · Private preview', 1)
+    private_html = private_html.replace(
+        'The wheel installs offline with no third-party runtime dependencies. The source ZIP includes',
+        'The original review wheel installs offline with no third-party runtime dependencies. The matching source ZIP includes',
+        1,
+    )
+    (ROOT/'huggingface-space/index.html').write_text(private_html)
 landing_source=ROOT/'landing.source.html'
 if landing_source.exists():
     config=json.loads((ROOT/'deployment-config.json').read_text())
