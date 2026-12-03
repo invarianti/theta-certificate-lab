@@ -144,7 +144,7 @@ code,pre,.mono { font-family: var(--font-mono); }
 .text-link { max-width: 100%; text-align: left; }
 .link-action svg { flex: none; }
 .link-action__label { min-width: 0; }
-.link-action:is(:hover, :focus-visible) .link-action__label {
+.link-action:not(.button):is(:hover, :focus-visible) .link-action__label {
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }

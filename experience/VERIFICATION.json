@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "8d26c3e52b208c6f4e680d495b0c211d2aae4b43c01477ca402573dff80ac937",
+  "htmlSha256": "5d235bd881f7e9e106ac7ac81d9ba4bc2fa23dd35ec4f939fdabce60a072ff20",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "4f7ec7892daebd7e3378b62a3166fbbde543ddc1ae8e5281ceb50ee411bff57b",
+  "invariantiHtmlSha256": "55015135cb8d3936d5487dba48c3964a5abc1ac278b267031cef3d32bdd5284a",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -99,7 +99,7 @@
   "linkActions": {
     "renderedActionsChecked": 34,
     "allFiveResultTabs": true,
-    "underlineOnHoverAndKeyboardFocus": true,
+    "underlineOnHoverAndKeyboardFocus": "Text links only",
     "viewportWidths": [
       390,
       600,
@@ -108,7 +108,8 @@
     ],
     "actionTargetsPreserved": true,
     "pillButtonsWithoutIcons": true,
-    "tabIconsPreserved": 5
+    "tabIconsPreserved": 5,
+    "pillHoverDecoration": "none"
   },
   "bodyCopySize": {
     "reference": "Go from a quoted number\u2026",
