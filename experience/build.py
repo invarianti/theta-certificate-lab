@@ -4,7 +4,10 @@ Inputs are the verified private v0.1.0 release assets.
 from argparse import ArgumentParser
 from pathlib import Path
 import base64, hashlib, json, re, zipfile
+from shutil import copyfile
+
 ROOT = Path(__file__).resolve().parent
+MEDIA_FILES = ('accurate-enough.mp4', 'accurate-enough-poster.jpg')
 parser = ArgumentParser(description=__doc__)
 parser.add_argument('--huggingface-review-zip', type=Path,
                     help='Original Theta_Hugging_Face_Static_Space_R2.zip for the private Space')
@@ -62,7 +65,6 @@ for key,rel in {
  'manifest':'MANIFEST_SHA256.json'
 }.items():
     assets[key]=asset_bytes(source_bytes(rel),Path(rel).name,'text/plain;charset=utf-8')
-assets['thumbnail']=asset(ROOT/'THETA_THUMBNAIL_R2.png',mime='image/png')
 payload={
  'product':'Theta Certificate Lab',
  'experienceRevision':'R2',
@@ -87,7 +89,7 @@ assets['release-verification']=asset(ROOT/'inputs/VERIFICATION.json')
 assets['release-checksums']=asset(ROOT/'inputs/SHA256SUMS',mime='text/plain;charset=utf-8')
 def json_for_html(value):
     return json.dumps(value,separators=(',',':')).replace('<','\\u003c')
-thumbnail_src='data:image/png;base64,'+assets['thumbnail']['data']
+thumbnail_src='./accurate-enough-poster.jpg'
 html=(ROOT/'index.source.html').read_text().replace('</style>', (ROOT/'typography.css').read_text()+'</style>', 1)
 icons=json.loads((ROOT/'capability-icons.json').read_text())
 for key, paths in icons.items():
@@ -115,9 +117,11 @@ for key, paths in action_icons.items():
         f'{paths}</svg>'
     )
     html = html.replace(f'__ACTION_{key}__', icon)
-html=html.replace('__APP_DATA__',json_for_html(data)).replace('__APP_ASSETS__',json_for_html(assets)).replace('__THUMBNAIL_SRC__',thumbnail_src)
+html=html.replace('__APP_DATA__',json_for_html(data)).replace('__APP_ASSETS__',json_for_html(assets))
 (ROOT/'Theta_Certificate_Lab_Experience_R2.html').write_text(html)
 (ROOT/'dist/index.html').write_text(html)
+for name in MEDIA_FILES:
+    copyfile(ROOT/name, ROOT/'dist'/name)
 invarianti_html, removed = re.subn(r'<footer class="footer">.*?</footer>', '', html, count=1, flags=re.S)
 if removed != 1:
     raise ValueError('Expected the standalone footer')
@@ -158,6 +162,8 @@ if args.huggingface_review_zip:
         1,
     )
     (ROOT/'huggingface-space/index.html').write_text(private_html)
+    for name in MEDIA_FILES:
+        copyfile(ROOT/name, ROOT/'huggingface-space'/name)
 landing_source=ROOT/'landing.source.html'
 if landing_source.exists():
     config=json.loads((ROOT/'deployment-config.json').read_text())

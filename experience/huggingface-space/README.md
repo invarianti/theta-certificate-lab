@@ -18,8 +18,8 @@ Full certificate replay runs explicitly in the local Python toolkit.
 
 The embedded wheel and source ZIP are from the original review snapshot.
 The package provenance records their SHA-256 checksums. The saved reports
-and thumbnail retain their original bytes. The software retains its MIT
-license and existing attribution.
+retain their original bytes. The film and its poster are served as separate
+media files. The software retains its MIT license and existing attribution.
 
 The [Theta Certificate Lab software repository](https://github.com/invarianti/theta-certificate-lab)
 maintains the experience. This Space serves the static deployment copy.

@@ -18,7 +18,7 @@
 <main id="main">
 <section class="wrap hero" aria-labelledby="hero-title">
  <div><div class="eyebrow cyan">Research software / Theta Certificate Lab</div><h1 id="hero-title">An exact check.<br>A reusable result.</h1><p class="intro">Replay the source certificate, test an interval family, and save the calculation behind the answer.</p><div class="hero-actions"><button class="button primary" data-open-lab>Explore the lab <span aria-hidden="true">↗</span></button><a class="button" href="https://github.com/invarianti/theta-certificate-lab" target="_blank" rel="noopener noreferrer">Source on GitHub <span aria-hidden="true">↗</span></a></div><div class="meta"><span>Python 3.10+</span><span>Exact arithmetic</span><span>MIT software</span></div><p class="small-note" data-preview-note>Local experience preview · GitHub is private until the release is approved.</p></div>
- <figure class="hero-visual"><img src="__THUMBNAIL_SRC__" alt="Check the margin. A continuous cyan and blue dotted mathematical ribbon crosses the title above the credits Khalig Isgandarov, Vugar Abdulaliyev and invarianti.org."><figcaption>Move an uncertainty bound. Inspect a saved certificate. Take the same question into Python.</figcaption></figure>
+ <figure class="hero-visual"><img src="__THUMBNAIL_SRC__" alt="Accurate Enough? An engineer examines a spacecraft component in a vibration lab."><figcaption>Move an uncertainty bound. Inspect a saved certificate. Take the same question into Python.</figcaption></figure>
 </section>
 <section class="wrap intro-strip" aria-label="Why use Theta Certificate Lab?">
  <article><span class="mini-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3H4v18h16V7l-4-4H7Z"/><path d="M15 3v5h5M8 12h8M8 16h5"/></svg></span><h3>Review the number.</h3><p>Follow a quoted bound back to the inputs, arithmetic and assumptions that support it.</p></article>
@@ -52,7 +52,11 @@ let labBlobUrl=null;
 function getBundledLabUrl(){
  if(!labBlobUrl){
   const bytes=Uint8Array.from(atob(bundledLab),c=>c.charCodeAt(0));
-  labBlobUrl=URL.createObjectURL(new Blob([bytes],{type:'text/html;charset=utf-8'}));
+  let html=new TextDecoder().decode(bytes);
+  for(const name of ['accurate-enough-poster.jpg','accurate-enough.mp4']){
+   html=html.replaceAll('"./'+name+'"','"'+new URL('./'+name,location.href).href+'"');
+  }
+  labBlobUrl=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}));
  }
  return labBlobUrl;
 }
