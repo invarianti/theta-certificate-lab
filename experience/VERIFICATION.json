@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "d34ba407de123473b33ad804da43e32ebf67d420c4c3545e9ee3972dbea5af56",
+  "htmlSha256": "809f7238cd035664ed84d48f75c1091be1569680227693bf271bdc0dbdd70a95",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "70847e291c26f66f2a95285876afa36e218d978666554d3a82414b5bf9aaf58d",
+  "invariantiHtmlSha256": "99f24e8a7d685b5a3bd01bb85fbab468d6e154aa287602f8bb4c55118c17a367",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -112,5 +112,26 @@
     "reference": "Go from a quoted number\u2026",
     "sizePx": 16,
     "desktopAndMobileComputedStyle": "PASS"
+  },
+  "liveCalculation": {
+    "alwaysVisible": true,
+    "testedRadii": [
+      "1/20",
+      "1/10",
+      "1/5",
+      "21/100"
+    ],
+    "displayedMargins": [
+      "1/10",
+      "0",
+      "-1/5",
+      "-11/50"
+    ],
+    "negativeWitness": "theta=0, b0=61/100",
+    "resultAndFormulaFitAtWidths": [
+      320,
+      390,
+      960
+    ]
   }
 }
