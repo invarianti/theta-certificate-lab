@@ -35,10 +35,10 @@
   },
   "embeddedAssetsVerified": 29,
   "savedScienceDataEqual": true,
-  "htmlSha256": "8a5b4b39b71f5c830636a383b820cc0d72b0b3e7e0fd01eeca4341bbdc52e123",
+  "htmlSha256": "a9515a371de4877392b494f0fddd7f8dcbd428ea65ad1e9cf4ae9a987aeb1ee8",
   "huggingFaceStatus": "STATIC_FILES_PREPARED; existing browser redirected to login; no verified destination",
   "nativeScientificDeliveries": 0,
-  "invariantiHtmlSha256": "07f482dcb1cb6fc2faf04c3f52d4d912a3c8f423a672ffe8573dfe2f7851b2a8",
+  "invariantiHtmlSha256": "6702a0b5f3e26d7f9d903795ca6915277d5cfc8dc6c66d0fa6031b806df4c0e4",
   "standaloneAttributionRetained": true,
   "invariantiFooterAttributionRemoved": true,
   "globalTypography": "Clean font-body, font-display, font-ui and font-mono tokens",
@@ -133,5 +133,10 @@
       390,
       960
     ]
+  },
+  "disclosures": {
+    "sharedTrailingChevrons": 6,
+    "keyboardToggle": "PASS",
+    "mobile390px": "PASS"
   }
 }

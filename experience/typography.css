@@ -197,3 +197,27 @@ code,pre,.mono { font-family: var(--font-mono); }
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+/* Portable styles from Invarianti's disclosure-summary.css. */
+:root summary.iaDisclosureSummary {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  cursor: pointer;
+  list-style: none;
+}
+:root summary.iaDisclosureSummary::marker { content: ""; }
+:root summary.iaDisclosureSummary::-webkit-details-marker { display: none; }
+:root summary.iaDisclosureSummary > span { min-width: 0; }
+:root summary.iaDisclosureSummary > svg {
+  width: 1rem;
+  height: 1rem;
+  flex: 0 0 auto;
+  margin-block-start: max(0px, calc((1lh - 1rem) / 2));
+  transition: transform var(--motion-fast, 120ms) ease;
+}
+:root details[open] > summary.iaDisclosureSummary > svg { transform: rotate(180deg); }
+@media (prefers-reduced-motion: reduce) {
+  :root summary.iaDisclosureSummary > svg { transition: none; }
+}
