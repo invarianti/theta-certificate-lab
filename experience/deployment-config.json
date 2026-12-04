@@ -1,16 +1,16 @@
 {
-  "phase": "private-preview",
+  "phase": "public",
   "githubRepositoryUrl": "https://github.com/invarianti/theta-certificate-lab",
   "githubCandidateCommit": "4d345e245b3f711d4eed389f7a37a0bdedbfcb6d",
-  "githubPublicReleaseUrl": null,
+  "githubPublicReleaseUrl": "https://github.com/invarianti/theta-certificate-lab/releases/tag/v0.1.0",
   "huggingFaceSpaceUrl": "https://huggingface.co/spaces/invariantiorg/theta-certificate-lab",
   "invariantiPathProposal": "/labs/theta-certificate-lab",
   "canonicalUrl": null,
-  "previewDelivery": "Open the private Hugging Face App tab while signed in to Invarianti.",
-  "publicationStatus": "GitHub v0.1.0 and the Hugging Face preview are private.",
-  "publicReleaseVerified": false,
+  "previewDelivery": "Open the public Hugging Face Space.",
+  "publicationStatus": "GitHub v0.1.0 and the Hugging Face Space are public.",
+  "publicReleaseVerified": true,
   "githubReleaseUrl": "https://github.com/invarianti/theta-certificate-lab/releases/tag/v0.1.0",
   "huggingFaceApplicationOrigin": "https://invariantiorg-theta-certificate-lab.static.hf.space",
-  "huggingFaceRevision": "cef040852ca32c7d4e878cb6b6e12e0f37a44256",
-  "huggingFaceVisibility": "private"
+  "huggingFaceRevision": "eb984418e84453c2dc87b2a9ecc95ac130527a0a",
+  "huggingFaceVisibility": "public"
 }

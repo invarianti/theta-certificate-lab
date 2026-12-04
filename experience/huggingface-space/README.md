@@ -12,11 +12,11 @@ short_description: Explore exact bounds, uncertainty and saved results.
 
 # Theta Certificate Lab
 
-This private preview hosts the current interactive design. It evaluates the
+This Space hosts the Theta Certificate Lab. It evaluates the
 exact one-lag browser illustration and presents five families of saved results.
 Full certificate replay runs explicitly in the local Python toolkit.
 
-The embedded wheel and source ZIP are from the original review snapshot.
+The embedded wheel and source ZIP match the GitHub v0.1.0 release.
 The package provenance records their SHA-256 checksums. The saved reports
 retain their original bytes. The film and its poster are served as separate
 media files. The software retains its MIT license and existing attribution.

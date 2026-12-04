@@ -72,7 +72,7 @@ payload={
  'sourceEdition':'R9 / D2',
  'reviewDate':'2026-12-03',
  'embeddedDownloads':{
-    'identity':'Verified private v0.1.0 release',
+    'identity':'Verified GitHub v0.1.0 release',
     'sourceZip':{k:assets['toolkit'][k] for k in ('name','bytes','sha256')},
     'wheel':{k:assets['wheel'][k] for k in ('name','bytes','sha256')},
     'exampleReports':'historical package reports preserved byte for byte'
@@ -155,7 +155,7 @@ if args.huggingface_review_zip:
         if key not in {'toolkit', 'wheel', 'manifest', 'readme', 'provenance'} and value != assets[key]:
             raise ValueError(f'Unexpected change in retained R2 asset {key}')
     private_html = re.sub(block, lambda m: m[1] + json_for_html(private_assets) + m[3], html, count=1, flags=re.S)
-    private_html = private_html.replace('v0.1.0 · Private release', 'v0.1.0 · Private preview', 1)
+    private_html = private_html.replace('preview-label--version">v0.1.0</li>', 'preview-label--version">v0.1.0 · Private preview</li>', 1)
     private_html = private_html.replace(
         'The wheel installs offline with no third-party runtime dependencies. The source ZIP includes',
         'The original review wheel installs offline with no third-party runtime dependencies. The matching source ZIP includes',

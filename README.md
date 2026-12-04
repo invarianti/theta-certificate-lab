@@ -16,7 +16,7 @@ positive plot or a successful hash check is never used as a sign certificate.
 
 [![Accurate Enough? An engineer examines a spacecraft component in a vibration lab.](experience/accurate-enough-poster.jpg)](https://huggingface.co/spaces/invariantiorg/theta-certificate-lab)
 
-The film follows a spacecraft vibration model through wider uncertainty and a tighter calibration. [Watch in the private lab](https://huggingface.co/spaces/invariantiorg/theta-certificate-lab) or [open the optimized MP4](experience/accurate-enough.mp4).
+The film follows a spacecraft vibration model through wider uncertainty and a tighter calibration. [Watch in the lab](https://huggingface.co/spaces/invariantiorg/theta-certificate-lab) or [open the optimized MP4](experience/accurate-enough.mp4).
 
 ## Quick start
 

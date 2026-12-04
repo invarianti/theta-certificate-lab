@@ -37,8 +37,8 @@
       "sha256": "b537f6294e9126540ff225bae724230adb60f331da417c01ebd2ec14093eed5e"
     },
     "README.md": {
-      "bytes": 12155,
-      "sha256": "0540fbb88336fcb541cb83a3339f8775bf2d6c7246eb3c40fcfe6e53d73bb969"
+      "bytes": 12147,
+      "sha256": "7dca4b5bb78b6495606111102c24bc2c0a65971bd04aff36a63b644b9387f489"
     },
     "docs/ARITHMETIC.md": {
       "bytes": 3618,
@@ -81,8 +81,8 @@
       "sha256": "507d2a905599ff7e3db63bd1513dfeb41cc33148c241da9ef084a61f7eedbf9d"
     },
     "experience/README.md": {
-      "bytes": 1189,
-      "sha256": "8b870c9a6549ad437e8d56550d2cba524d75bf11472dd940675507e1648fef17"
+      "bytes": 1165,
+      "sha256": "c043dcd6bd8854524924db1962a5fb1e9945b57a1b29d0a8216e036da0e4db46"
     },
     "experience/THETA_THUMBNAIL_R2.png": {
       "bytes": 1894272,
@@ -105,24 +105,24 @@
       "sha256": "fa9361d725f59c9c31213d146cb4b0a35ac1931c0589aa1d8e760d3d1331c13a"
     },
     "experience/build.py": {
-      "bytes": 10253,
-      "sha256": "e7576b60f6010b3d24cc48e427101dead8b2fd0112b3e67f6abd0aa48bc3741c"
+      "bytes": 10291,
+      "sha256": "2f60b850b44892bcbd15606e4bd4700b8c7a35ab41e84a73365cd6223a6b65e5"
     },
     "experience/capability-icons.json": {
       "bytes": 682,
       "sha256": "289465397cef26283b219e1c05c1d32edee9dfbaaca4f90a1fa4600b38138cf8"
     },
     "experience/deployment-config.json": {
-      "bytes": 905,
-      "sha256": "99ea25a0bac4817d3ae81e68a8865989491dd852180f5006476bedf696716d90"
+      "bytes": 927,
+      "sha256": "4217c1a282eef46c55d0589301cd43be20276b2733813c054c4779f7fffdf376"
     },
     "experience/huggingface-space/README.md": {
-      "bytes": 936,
-      "sha256": "76a789f1e4f77848fa648ce51c9afb7aea1d5aed8f46cab2721aeb1285d376de"
+      "bytes": 915,
+      "sha256": "bf7281cd63c8d49c6b4656868cefd2970b8c15b9e28aec3ca6b2859827e4faaa"
     },
     "experience/index.source.html": {
-      "bytes": 75936,
-      "sha256": "292d3be27bedb9305d67b32aea53c29f5ba775fd272804ef48fedc71e39cf470"
+      "bytes": 75917,
+      "sha256": "28cace0a978543891f38645e987e357bd40e63fce2e99c9996538b23bb346772"
     },
     "experience/inputs/SHA256SUMS": {
       "bytes": 300,
