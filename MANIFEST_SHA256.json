@@ -114,15 +114,15 @@
     },
     "experience/deployment-config.json": {
       "bytes": 905,
-      "sha256": "f5088a0252540d5a2c4781414fd9964f48561b329ffbadf89c484a4d8ab08f06"
+      "sha256": "08bf132540c906a1a6ae4322eb03b1fc5770f5cbea0472873c9cac39a3dc92f3"
     },
     "experience/huggingface-space/README.md": {
       "bytes": 936,
       "sha256": "76a789f1e4f77848fa648ce51c9afb7aea1d5aed8f46cab2721aeb1285d376de"
     },
     "experience/index.source.html": {
-      "bytes": 76395,
-      "sha256": "4dc72e56bcba9ddde82e436ef52ada1c264b3f61a7a9f7e3673c685b6ba2d341"
+      "bytes": 76274,
+      "sha256": "3bebc9356f31c008a94292248158e2a8d4541ad653a10ad958a6b05d314a9e2e"
     },
     "experience/inputs/SHA256SUMS": {
       "bytes": 300,
@@ -145,8 +145,8 @@
       "sha256": "52302eafee1613ae1d62597431a70bd04a0e6241fae419197ab9f5cc3912fd8b"
     },
     "experience/typography.css": {
-      "bytes": 10213,
-      "sha256": "fc0e2a057b2885b103e4a4ac249c2b833a6c480e6793688a873d4f4d0af7fd4f"
+      "bytes": 10235,
+      "sha256": "bcaa6b4e96bca7529a86885147947d46a28ffc7bc1ee881c0900d16b1abaeeae"
     },
     "pyproject.toml": {
       "bytes": 1020,

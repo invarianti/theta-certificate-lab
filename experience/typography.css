@@ -40,6 +40,7 @@ code,pre,.mono { font-family: var(--font-mono); }
   --ia-green: #00C243;
   --ia-blue: #005BFF;
   --ia-yellow: #FFD400;
+  --ia-pink: #FF007A;
   --status-positive: color-mix(in srgb, var(--ia-green) 90%, var(--ia-white) 10%);
   --status-governed: color-mix(in srgb, var(--ia-blue) 90%, var(--ia-white) 10%);
   --status-attention: color-mix(in srgb, var(--ia-yellow) 90%, var(--ia-white) 10%);
